@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.5.0](https://github.com/standardnotes/plugins/compare/@standardnotes/authenticator@2.4.15...@standardnotes/authenticator@2.5.0) (2026-12-01)
+
+### Features
+
+* scroll to bottom ([#82](https://github.com/standardnotes/plugins/issues/82)) ([4aaa391](https://github.com/standardnotes/plugins/commit/4aaa3911fcfaef250ee31ffcfd85cf8ffa4ca3cc))
+
 ## [2.4.15](https://github.com/standardnotes/plugins/compare/@standardnotes/authenticator@2.4.14...@standardnotes/authenticator@2.4.15) (2026-11-16)
 
 **Note:** Version bump only for package @standardnotes/authenticator

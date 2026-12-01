@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.9.0](https://github.com/standardnotes/plugins/compare/@standardnotes/spreadsheets@1.8.16...@standardnotes/spreadsheets@1.9.0) (2026-12-01)
+
+### Features
+
+* scroll to bottom ([#82](https://github.com/standardnotes/plugins/issues/82)) ([4aaa391](https://github.com/standardnotes/plugins/commit/4aaa3911fcfaef250ee31ffcfd85cf8ffa4ca3cc))
+
 ## [1.8.16](https://github.com/standardnotes/plugins/compare/@standardnotes/spreadsheets@1.8.15...@standardnotes/spreadsheets@1.8.16) (2026-11-16)
 
 **Note:** Version bump only for package @standardnotes/spreadsheets

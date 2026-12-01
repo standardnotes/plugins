@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.7.0](https://github.com/standardnotes/plugins/compare/@standardnotes/classic-code-editor@1.6.15...@standardnotes/classic-code-editor@1.7.0) (2026-12-01)
+
+### Features
+
+* remember cursor position ([#83](https://github.com/standardnotes/plugins/issues/83)) ([0577248](https://github.com/standardnotes/plugins/commit/05772489a2b8c0c08b9a4aac575536f3d80e1619))
+* scroll to bottom ([#82](https://github.com/standardnotes/plugins/issues/82)) ([4aaa391](https://github.com/standardnotes/plugins/commit/4aaa3911fcfaef250ee31ffcfd85cf8ffa4ca3cc))
+
 ## [1.6.15](https://github.com/standardnotes/plugins/compare/@standardnotes/classic-code-editor@1.6.14...@standardnotes/classic-code-editor@1.6.15) (2026-11-16)
 
 **Note:** Version bump only for package @standardnotes/classic-code-editor

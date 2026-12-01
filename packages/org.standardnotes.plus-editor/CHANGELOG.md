@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.10.0](https://github.com/standardnotes/plugins/compare/@standardnotes/rich-text@1.9.15...@standardnotes/rich-text@1.10.0) (2026-12-01)
+
+### Features
+
+* scroll to bottom ([#82](https://github.com/standardnotes/plugins/issues/82)) ([4aaa391](https://github.com/standardnotes/plugins/commit/4aaa3911fcfaef250ee31ffcfd85cf8ffa4ca3cc))
+
 ## [1.9.15](https://github.com/standardnotes/plugins/compare/@standardnotes/rich-text@1.9.14...@standardnotes/rich-text@1.9.15) (2026-11-16)
 
 **Note:** Version bump only for package @standardnotes/rich-text
