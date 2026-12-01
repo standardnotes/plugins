@@ -8,12 +8,12 @@
   "file_type": "txt",
   "showInGallery": true,
   "identifier": "com.sncommunity.markdown-math",
-  "version": "1.5.15",
+  "version": "1.6.0",
   "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.markdown-math/index.html",
   "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.markdown-math.zip",
   "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.markdown-math.json",
   "publisher": "Standard Notes Community",
   "description": "A beautiful split-pane Markdown editor with synced-scroll, LaTeX support, and colorful syntax.",
-  "base64Hash": "56cf485b6646a27524eb144d67d02354315027d6eb250d6577a0faadda895d57",
-  "binaryHash": "1925e36911da07f765e7630c7454bcb21ec99986c67513562b4d1db670b0ed42"
+  "base64Hash": "a61105bd98cafc4826790c7f3e29b61b1c7c5a1c73a58135d9694a5906e6dafc",
+  "binaryHash": "cf627bd9925c3cf71c7f363274517bc3cde27f1c945bfe2fba986c1a11bacdf3"
 }

@@ -8,12 +8,12 @@
   "file_type": "txt",
   "showInGallery": true,
   "identifier": "org.standardnotes.code-editor",
-  "version": "1.6.15",
+  "version": "1.7.0",
   "url": "https://standardnotes.github.io/plugins/cdn/dist/static/org.standardnotes.code-editor/index.html",
   "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/org.standardnotes.code-editor.zip",
   "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/org.standardnotes.code-editor.json",
   "publisher": "Standard Notes Community",
   "description": "Syntax highlighting and convenient keyboard shortcuts for over 120 programming languages. Ideal for code snippets and procedures.",
-  "base64Hash": "d57a4f826e3bc849893d9e328792632313069936b4e5e3b7ffeedf2df8b1570d",
-  "binaryHash": "0c648c37800d9f3d5f3d5e8719244730b528ec117af67c91e813adc1018f86f1"
+  "base64Hash": "8cee96f4c5f044e12f506abd737fa94779faca7c1ba4aa8dc96326cb48f0eac7",
+  "binaryHash": "29ccfb6fcf5a00f444e4b5a92877d9a7c2caf2b71a688714bf42e737706a9412"
 }

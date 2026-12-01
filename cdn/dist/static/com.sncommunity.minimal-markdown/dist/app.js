@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', function (event) {
   var workingNote, clientData;
   var lastValue, lastUUID;
   var editor;
+  var caretRegistration;
   var ignoreTextChange = false;
   var initialLoad = true;
 
@@ -79,6 +80,7 @@ document.addEventListener('DOMContentLoaded', function (event) {
       if (initialLoad) {
         initialLoad = false;
         editor.getDoc().clearHistory();
+        caretRegistration.notifyTextLoaded();
       }
 
       editor.setOption('spellcheck', workingNote.content.spellcheck);
@@ -95,6 +97,7 @@ document.addEventListener('DOMContentLoaded', function (event) {
       inputStyle: getInputStyleForEnvironment()
     });
     editor.setSize(undefined, '100%');
+    caretRegistration = componentRelay.registerCaretHandler(ComponentRelay.createCodeMirrorCaretHandler(editor));
     editor.on('change', function () {
       if (ignoreTextChange) {
         return;
@@ -102,6 +105,17 @@ document.addEventListener('DOMContentLoaded', function (event) {
 
       saveNote();
     });
+
+    var _componentRelay$regis = componentRelay.registerScrollContainer(editor.getScrollerElement(), {
+      moveCaretToEnd: function moveCaretToEnd() {
+        editor.focus();
+        editor.execCommand('goDocEnd');
+      }
+    }),
+        notifyContentChange = _componentRelay$regis.notifyContentChange; // CodeMirror sizes its content area through style changes, which the relay doesn't observe
+
+
+    editor.on('update', notifyContentChange);
   }
 
   function getInputStyleForEnvironment() {

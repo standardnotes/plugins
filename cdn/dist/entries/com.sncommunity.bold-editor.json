@@ -8,12 +8,12 @@
   "file_type": "html",
   "showInGallery": false,
   "identifier": "com.sncommunity.bold-editor",
-  "version": "1.7.15",
+  "version": "1.8.0",
   "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.bold-editor/dist/index.html",
   "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.bold-editor.zip",
   "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.bold-editor.json",
   "publisher": "Standard Notes Retired",
   "description": "A simple and peaceful rich editor that helps you write and think clearly.",
-  "base64Hash": "d77a035717b0e6f65ed8aaac0e18a9d8e5a8c8273884b4d8cbcb541a59b73a22",
-  "binaryHash": "2b834ed339519d3ac4a8ce33993acba5e500ddb54831ab4c399ce7f732e5fb97"
+  "base64Hash": "d6815aa6f3ccf9884e58bc00d6ce6393faff40aaa3511e6ace75c5c48f09eba1",
+  "binaryHash": "a2afc36cdad886197c83b3f7bf4742eb7c06f7f9c198643c5de9fd47cdb2b3d1"
 }

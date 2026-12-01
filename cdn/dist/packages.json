@@ -9,14 +9,14 @@
     "file_type": "md",
     "showInGallery": true,
     "identifier": "com.sncommunity.minimal-markdown",
-    "version": "1.4.15",
+    "version": "1.5.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.minimal-markdown/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.minimal-markdown.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.minimal-markdown.json",
     "publisher": "Standard Notes Community",
     "description": "A minimal Markdown editor with live rendering and in-text search via Ctrl/Cmd + F",
-    "base64Hash": "005b0f7c0ee3e91eb406022c119d563bfd106dce84200d345ff78c8eb88fb4b6",
-    "binaryHash": "c6780f9f5cb07e6256dafa6d47c2d1ba88fd9c8b544266b349a9ddd7dbf59975"
+    "base64Hash": "7409ebd26bab18f81a70b1852319705dc208ce6f94a238d1cb2a1024e316f44e",
+    "binaryHash": "0b9a9ed01ce5fbae8198327f82351e28987bf46a3dd6995e306793d949e5d02c"
   },
   "com.sncommunity.bold-editor": {
     "name": "Bold Editor",
@@ -28,14 +28,14 @@
     "file_type": "html",
     "showInGallery": false,
     "identifier": "com.sncommunity.bold-editor",
-    "version": "1.7.15",
+    "version": "1.8.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.bold-editor/dist/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.bold-editor.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.bold-editor.json",
     "publisher": "Standard Notes Retired",
     "description": "A simple and peaceful rich editor that helps you write and think clearly.",
-    "base64Hash": "d77a035717b0e6f65ed8aaac0e18a9d8e5a8c8273884b4d8cbcb541a59b73a22",
-    "binaryHash": "2b834ed339519d3ac4a8ce33993acba5e500ddb54831ab4c399ce7f732e5fb97"
+    "base64Hash": "d6815aa6f3ccf9884e58bc00d6ce6393faff40aaa3511e6ace75c5c48f09eba1",
+    "binaryHash": "a2afc36cdad886197c83b3f7bf4742eb7c06f7f9c198643c5de9fd47cdb2b3d1"
   },
   "com.sncommunity.advanced-checklist": {
     "name": "Advanced Checklist",
@@ -47,14 +47,14 @@
     "file_type": "json",
     "showInGallery": true,
     "identifier": "com.sncommunity.advanced-checklist",
-    "version": "0.5.25",
+    "version": "0.6.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.advanced-checklist/build/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.advanced-checklist.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.advanced-checklist.json",
     "publisher": "Standard Notes Community",
     "description": "A task editor with grouping functionality.",
-    "base64Hash": "8713baba449f79ff0532ce4ad6ba0323f2de143b4a6a31a4427c3b80f4c7daa6",
-    "binaryHash": "c6f1d1f3ce7ed12113e8dafc304b7ee3b61ac2f7aa8568d058832ea33556dbc2"
+    "base64Hash": "d4a102d5ac090ad73026db9cd131b8fe9f5d8227378343ac49bab6c8ee5bea1c",
+    "binaryHash": "9a6af710992d4f66a114f4b40fd09faef34629966ae49811af934034fc28b2fa"
   },
   "com.sncommunity.markdown-basic": {
     "name": "Basic Markdown",
@@ -66,14 +66,14 @@
     "file_type": "md",
     "showInGallery": true,
     "identifier": "com.sncommunity.markdown-basic",
-    "version": "1.7.15",
+    "version": "1.8.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.markdown-basic/dist/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.markdown-basic.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.markdown-basic.json",
     "publisher": "Standard Notes Community",
     "description": "A Markdown editor with dynamic split-pane preview.",
-    "base64Hash": "145c94efc48edae78395b16b5fc399da55fc4dc8f37e9e0a7e61ca893b45a0d4",
-    "binaryHash": "18bb0c3f9afe963ea77f0787f0776c60fc15db7c348448b359e58a8c3f7fe5e8"
+    "base64Hash": "ce4938dca5fd95bc6f580c2ae67239fb5c382505135c3b5a1674dad4c824d732",
+    "binaryHash": "411e7dd68320c2f479e4b12b140bd2933777f2dc93557523c75e7bcb9c5c54b1"
   },
   "com.sncommunity.markdown-math": {
     "name": "Markdown Math",
@@ -85,14 +85,14 @@
     "file_type": "txt",
     "showInGallery": true,
     "identifier": "com.sncommunity.markdown-math",
-    "version": "1.5.15",
+    "version": "1.6.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.markdown-math/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.markdown-math.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.markdown-math.json",
     "publisher": "Standard Notes Community",
     "description": "A beautiful split-pane Markdown editor with synced-scroll, LaTeX support, and colorful syntax.",
-    "base64Hash": "56cf485b6646a27524eb144d67d02354315027d6eb250d6577a0faadda895d57",
-    "binaryHash": "1925e36911da07f765e7630c7454bcb21ec99986c67513562b4d1db670b0ed42"
+    "base64Hash": "a61105bd98cafc4826790c7f3e29b61b1c7c5a1c73a58135d9694a5906e6dafc",
+    "binaryHash": "cf627bd9925c3cf71c7f363274517bc3cde27f1c945bfe2fba986c1a11bacdf3"
   },
   "com.sncommunity.dracula-theme": {
     "name": "Dracula",
@@ -119,14 +119,14 @@
     "file_type": "md",
     "showInGallery": true,
     "identifier": "com.sncommunity.markdown-visual",
-    "version": "1.4.18",
+    "version": "1.5.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.markdown-visual/build/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.markdown-visual.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.markdown-visual.json",
     "publisher": "Standard Notes Community",
     "description": "A WYSIWYG-style Markdown editor that renders Markdown in preview-mode while you type without displaying any syntax.",
-    "base64Hash": "6a952172ad8898fc13a3ce84743c827eedc759d41e666e72cd6d3fcd93a93aba",
-    "binaryHash": "cb7d7220d397b8bf6d296edae3f2a21778b4857f52a15dc40f8515742116ca68"
+    "base64Hash": "7962565025efa828c1e8ea0f10509c9b8246fb2cc2adaa7497941030099ce770",
+    "binaryHash": "64f364d38012352dcf7a45688e5b4794f035d68192c820d814af21a73f9ff112"
   },
   "org.standardnotes.legacy.file-safe": {
     "name": "FileSafe Legacy",
@@ -153,14 +153,14 @@
     "file_type": "md",
     "showInGallery": true,
     "identifier": "org.standardnotes.advanced-markdown-editor",
-    "version": "1.8.15",
+    "version": "1.9.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/org.standardnotes.advanced-markdown-editor/dist/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/org.standardnotes.advanced-markdown-editor.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/org.standardnotes.advanced-markdown-editor.json",
     "publisher": "Standard Notes Community",
     "description": "A fully featured Markdown editor that supports live preview, a styling toolbar, and split pane support.",
-    "base64Hash": "3f4932010a96c3b65bed6c2b08d14db547fb74336cf77ccea72188948a728f9a",
-    "binaryHash": "bcd47fa9b22ad0623e15b366c54099a42938cc400208fb95bd20e96f8986693d"
+    "base64Hash": "6662ac4d096533dffd6756922c70ceabfc9280f19d6abc30574c3631a9607bf8",
+    "binaryHash": "605f3cc561063e43cda661b1b90c0460958a322af0d647cf3450af518028c226"
   },
   "org.standardnotes.plus-editor": {
     "name": "Rich Text",
@@ -172,14 +172,14 @@
     "file_type": "html",
     "showInGallery": true,
     "identifier": "org.standardnotes.plus-editor",
-    "version": "1.9.15",
+    "version": "1.10.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/org.standardnotes.plus-editor/dist/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/org.standardnotes.plus-editor.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/org.standardnotes.plus-editor.json",
     "publisher": "Standard Notes Community",
     "description": "From highlighting to custom font sizes and colors, to tables and lists, this editor is perfect for crafting any document.",
-    "base64Hash": "2ff46b211dff8532c69cc125e451b7a86e6929220d8abd3bbd3da4d2055e2184",
-    "binaryHash": "3df5ccd953f5615b8406e8c38b332bde9816044193c30451f839c9caf1412c30"
+    "base64Hash": "635ac96670dda7f7cf08ee6a70075361871cbd9048d98e41216964ce0ea98e4f",
+    "binaryHash": "7000231adc9609684ad5faa32f2396a0e9153e449a516bf14cf5a27b11903765"
   },
   "org.standardnotes.simple-task-editor": {
     "name": "Checklist",
@@ -191,14 +191,14 @@
     "file_type": "md",
     "showInGallery": true,
     "identifier": "org.standardnotes.simple-task-editor",
-    "version": "1.6.18",
+    "version": "1.7.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/org.standardnotes.simple-task-editor/dist/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/org.standardnotes.simple-task-editor.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/org.standardnotes.simple-task-editor.json",
     "publisher": "Standard Notes Community",
     "description": "A great way to manage short-term and long-term to-do's. You can mark tasks as completed, change their order, and edit the text naturally in place.",
-    "base64Hash": "5daa45e51242f8a8858a328bf77d6af472c2a9b9999efdc97e51694e082c5c9f",
-    "binaryHash": "faffe3f3adfe533834c824b60cc083d71a332e05562932576164b40957f0011e"
+    "base64Hash": "2684f8fe494869bb913d84c76fb2eb80ba85d0899969268eea7279f93ba8b9a0",
+    "binaryHash": "4fe36d1bdd4d75fe1ec0ade1560ce149e8b8823ff1e33fcfda43627e2ae90f97"
   },
   "org.standardnotes.code-editor": {
     "name": "Code",
@@ -210,14 +210,14 @@
     "file_type": "txt",
     "showInGallery": true,
     "identifier": "org.standardnotes.code-editor",
-    "version": "1.6.15",
+    "version": "1.7.0",
     "url": "https://standardnotes.github.io/plugins/cdn/dist/static/org.standardnotes.code-editor/index.html",
     "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/org.standardnotes.code-editor.zip",
     "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/org.standardnotes.code-editor.json",
     "publisher": "Standard Notes Community",
     "description": "Syntax highlighting and convenient keyboard shortcuts for over 120 programming languages. Ideal for code snippets and procedures.",
-    "base64Hash": "d57a4f826e3bc849893d9e328792632313069936b4e5e3b7ffeedf2df8b1570d",
-    "binaryHash": "0c648c37800d9f3d5f3d5e8719244730b528ec117af67c91e813adc1018f86f1"
+    "base64Hash": "8cee96f4c5f044e12f506abd737fa94779faca7c1ba4aa8dc96326cb48f0eac7",
+    "binaryHash": "29ccfb6fcf5a00f444e4b5a92877d9a7c2caf2b71a688714bf42e737706a9412"
   },
   "com.sncommunity.standard-blue-dark-theme": {
     "name": "Standard Blue Dark",

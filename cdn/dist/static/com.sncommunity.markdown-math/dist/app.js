@@ -17,6 +17,23 @@ document.addEventListener('DOMContentLoaded', function (event) {
       return undefined;
     }
   });
+  var caretRegistration = componentRelay.registerCaretHandler(ComponentRelay.createTextareaCaretHandler(editor)); 
+
+  componentRelay.registerScrollContainer(editor.closest('.ldt'), {
+    moveCaretToEnd: function moveCaretToEnd() {
+      var end = editor.value.length;
+      editor.focus({
+        preventScroll: true
+      });
+      editor.setSelectionRange(end, end);
+    },
+    beforeScrollToEnd: function beforeScrollToEnd() {
+      return window.upmath.lockScrollToSrc();
+    },
+    afterScrollToEnd: function afterScrollToEnd() {
+      return window.upmath.unlockScrollToSrc();
+    }
+  });
   componentRelay.streamContextItem(function (note) {
     workingNote = note; 
 
@@ -27,6 +44,7 @@ document.addEventListener('DOMContentLoaded', function (event) {
     editor.value = note.content.text;
     window.upmath.updateText();
     editor.setAttribute('spellcheck', JSON.stringify(workingNote.content.spellcheck));
+    caretRegistration.notifyTextLoaded();
   });
   editor.addEventListener('input', function (event) {
     var text = editor.value || '';
