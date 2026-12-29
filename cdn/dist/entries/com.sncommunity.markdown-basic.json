@@ -8,12 +8,12 @@
   "file_type": "md",
   "showInGallery": true,
   "identifier": "com.sncommunity.markdown-basic",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.markdown-basic/dist/index.html",
   "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.markdown-basic.zip",
   "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.markdown-basic.json",
   "publisher": "Standard Notes Community",
   "description": "A Markdown editor with dynamic split-pane preview.",
-  "base64Hash": "ce4938dca5fd95bc6f580c2ae67239fb5c382505135c3b5a1674dad4c824d732",
-  "binaryHash": "411e7dd68320c2f479e4b12b140bd2933777f2dc93557523c75e7bcb9c5c54b1"
+  "base64Hash": "11b4f0885dc7b3c19c07c62f8ce742f75a78d67280e771ad67f82156cb879c70",
+  "binaryHash": "b8a851daf9a4fb9f388ae477c694c9521e883d132f921832c29b6d3641fdc2c3"
 }

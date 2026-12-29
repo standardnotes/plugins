@@ -8,12 +8,12 @@
   "file_type": "md",
   "showInGallery": true,
   "identifier": "com.sncommunity.markdown-visual",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.markdown-visual/build/index.html",
   "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.markdown-visual.zip",
   "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.markdown-visual.json",
   "publisher": "Standard Notes Community",
   "description": "A WYSIWYG-style Markdown editor that renders Markdown in preview-mode while you type without displaying any syntax.",
-  "base64Hash": "7962565025efa828c1e8ea0f10509c9b8246fb2cc2adaa7497941030099ce770",
-  "binaryHash": "64f364d38012352dcf7a45688e5b4794f035d68192c820d814af21a73f9ff112"
+  "base64Hash": "6f4c8dea121ad238493cdd8efa8d531cc9bd75ceff1ce930b9af6a6207832353",
+  "binaryHash": "e6e351d502b8b645c65b70de7f40676d630f9af5b81f8275e6c87d60863c04b7"
 }

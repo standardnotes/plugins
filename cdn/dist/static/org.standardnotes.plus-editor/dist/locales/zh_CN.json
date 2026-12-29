@@ -1,0 +1,377 @@
+{
+  "headers": {
+    "plural-forms": "nplurals=2; plural=(n > 1);",
+    "language": "zh_CN"
+  },
+  "contexts": {
+    "Plugins.AdvancedChecklist.Action": {
+      "Cancel": [
+        "取消"
+      ],
+      "Close": [
+        "关闭"
+      ],
+      "Confirm": [
+        "确认"
+      ],
+      "Delete": [
+        "删除"
+      ],
+      "Delete Completed": [
+        "删除已完成任务"
+      ],
+      "Delete group": [
+        "删除群组"
+      ],
+      "Merge groups": [
+        "合并群组"
+      ],
+      "Merge into another group": [
+        "合并到其他群组"
+      ],
+      "Migrate": [
+        "迁移"
+      ],
+      "Rename": [
+        "重命名"
+      ],
+      "Reopen Completed": [
+        "重新打开已完成任务"
+      ]
+    },
+    "Plugins.AdvancedChecklist.AriaLabel": {
+      "Options for '${ groupName }' group": [
+        "“${ groupName }”群组的选项"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Confirmation": {
+      "Are you sure you want to delete completed tasks in the '${ groupName }' group?": [
+        "确定要删除“${ groupName }”群组中的已完成任务吗？"
+      ],
+      "Are you sure you want to delete the group '${ groupName }'?": [
+        "确定要删除群组“${ groupName }”吗？"
+      ],
+      "Are you sure you want to migrate legacy content to the new format?": [
+        "确定要将旧版内容迁移到新格式吗？"
+      ],
+      "Are you sure you want to reopen completed tasks in the '${ groupName }' group?": [
+        "确定要重新打开“${ groupName }”群组中的已完成任务吗？"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Error": {
+      "An error has occurred while parsing the note's content: ${ error }": [
+        "解析笔记内容时出错：${ error }"
+      ],
+      "The legacy content migration has been canceled by the user. Please reload this note to try again or switch to the Basic Checklist editor.": [
+        "用户已取消旧版内容迁移。请重新加载此笔记以重试，或切换到基础检查清单编辑器。"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Info": {
+      "${ completedTasks.length }/${ allTasks.length } task completed": [
+        "已完成 ${ allTasks.length } 个任务中的 ${ completedTasks.length } 个"
+      ],
+      "And ${ remainingGroups } other group": [
+        "以及其他 ${ remainingGroups } 个群组"
+      ],
+      "Get started by naming your first task group": [
+        "命名第一个任务群组以开始使用"
+      ],
+      "Select which group you want to merge '${ groupName }' into:": [
+        "选择要将“${ groupName }”合并到的群组："
+      ],
+      "There are no other groups to merge '${ groupName }' with.": [
+        "没有其他群组可与“${ groupName }”合并。"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Label": {
+      "Completed": [
+        "已完成"
+      ],
+      "Open": [
+        "未完成"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Placeholder": {
+      "Enter new group name": [
+        "输入新群组名称"
+      ],
+      "Name your task group and press enter": [
+        "命名任务群组并按回车键"
+      ],
+      "Type a task and press enter": [
+        "输入任务并按回车键"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Title": {
+      "Delete group": [
+        "删除群组"
+      ],
+      "Merging task groups": [
+        "正在合并任务群组"
+      ],
+      "Renaming group '${ groupName }':": [
+        "正在重命名群组“${ groupName }”："
+      ]
+    },
+    "Plugins.Authenticator.Action": {
+      "Add new": [
+        "新建"
+      ],
+      "Cancel": [
+        "取消"
+      ],
+      "Clear color": [
+        "清除颜色"
+      ],
+      "Confirm": [
+        "确认"
+      ],
+      "Create": [
+        "创建"
+      ],
+      "Edit": [
+        "编辑"
+      ],
+      "Export": [
+        "导出"
+      ],
+      "OK": [
+        "确定"
+      ],
+      "Remove": [
+        "移除"
+      ],
+      "Save": [
+        "保存"
+      ],
+      "Upload QR Code": [
+        "上传二维码"
+      ]
+    },
+    "Plugins.Authenticator.Confirmation": {
+      "Are you sure you want to auto-sort all entries alphabetically based on service name?": [
+        "确定要按服务名称的字母顺序自动排序所有条目吗？"
+      ],
+      "Are you sure you want to remove this entry?": [
+        "确定要移除此条目吗？"
+      ]
+    },
+    "Plugins.Authenticator.Error": {
+      "Error reading QR code from image. Please try again.": [
+        "无法从图片中读取二维码，请重试。"
+      ],
+      "The '${ otpData.type }' type is not supported.": [
+        "不支持“${ otpData.type }”类型。"
+      ],
+      "The note you selected already has existing data that is not valid with this editor. Please clear the note, or select a new one, and try again.": [
+        "您选择的笔记已包含不适用于此编辑器的现有数据。请清空该笔记，或选择一条新笔记，然后重试。"
+      ]
+    },
+    "Plugins.Authenticator.Info": {
+      "${ entries.length } TokenVault Entries": [
+        "${ entries.length } 个 TokenVault 条目"
+      ],
+      "Copied value to clipboard.": [
+        "已将值复制到剪贴板。"
+      ],
+      "This color will change depending on your active theme.": [
+        "此颜色将根据您当前使用的主题而变化。"
+      ],
+      "TokenVault Entries": [
+        "TokenVault 条目"
+      ]
+    },
+    "Plugins.Authenticator.Label": {
+      "Password only": [
+        "仅密码"
+      ]
+    },
+    "Plugins.Authenticator.Placeholder": {
+      "Account": [
+        "帐户"
+      ],
+      "Notes": [
+        "笔记"
+      ],
+      "Password": [
+        "密码"
+      ],
+      "Password (optional)": [
+        "密码（可选）"
+      ],
+      "Search entries...": [
+        "搜索条目..."
+      ],
+      "Secret": [
+        "密钥"
+      ],
+      "Service": [
+        "服务"
+      ]
+    },
+    "Plugins.Authenticator.Title": {
+      "Add new entry": [
+        "添加新条目"
+      ],
+      "Auto-sort entries": [
+        "自动排序条目"
+      ],
+      "Edit entry": [
+        "编辑条目"
+      ],
+      "Error": [
+        "错误"
+      ],
+      "Invalid Note": [
+        "笔记无效"
+      ],
+      "Remove ${ editEntry.entry.service }": [
+        "移除 ${ editEntry.entry.service }"
+      ]
+    },
+    "Plugins.CodeEditor.Action": {
+      "Disable": [
+        "禁用"
+      ],
+      "Enable": [
+        "启用"
+      ],
+      "Set as Default": [
+        "设为默认"
+      ]
+    },
+    "Plugins.CodeEditor.Info": {
+      "Success": [
+        "成功"
+      ]
+    },
+    "Plugins.CodeEditor.Label": {
+      "Language:": [
+        "语言："
+      ],
+      "Vim mode": [
+        "Vim 模式"
+      ]
+    },
+    "Plugins.ComponentRelay.Error": {
+      "This editor is unable to communicate with Standard Notes. Your changes may not be saved. Please backup your changes, then restart the application and try again.": [
+        "此编辑器无法与 Standard Notes 通信，更改可能无法保存。请备份更改，然后重启应用并重试。"
+      ]
+    },
+    "Plugins.Editor.Action": {
+      "Cancel": [
+        "取消"
+      ],
+      "Continue": [
+        "继续"
+      ]
+    },
+    "Plugins.Editor.Security": {
+      "We’ve detected that this note contains a script or code snippet which may be unsafe to execute. Scripts executed in the editor have the ability to impersonate as the editor to Standard Notes. Press Continue to mark this script as safe and proceed, or Cancel to avoid rendering this note.": [
+        "我们检测到此笔记包含可能不安全、不宜执行的脚本或代码片段。在编辑器中执行的脚本可能会向 Standard Notes 冒充编辑器身份。按“继续”可将此脚本标记为安全并继续操作，或按“取消”以避免渲染此笔记。"
+      ]
+    },
+    "Plugins.Excalidraw.Action": {
+      "Dark Mode": [
+        "深色模式"
+      ],
+      "Erase and Continue": [
+        "擦除并继续"
+      ],
+      "Light Mode": [
+        "浅色模式"
+      ]
+    },
+    "Plugins.Excalidraw.Info": {
+      "1. Switch to a different editor. Your data will be maintained.": [
+        "1. 切换到其他编辑器。您的数据将会保留。"
+      ],
+      "2. Click the \"Erase and Continue\" button below to erase your note data and start using this editor.": [
+        "2. 点击下方的“擦除并继续”按钮，擦除笔记数据并开始使用此编辑器。"
+      ],
+      "Loading...": [
+        "正在加载..."
+      ],
+      "The existing note is not compatible with this editor. You have two options:": [
+        "现有笔记与此编辑器不兼容。您有两个选择："
+      ]
+    },
+    "Plugins.MarkdownBasic.Action": {
+      "Edit": [
+        "编辑"
+      ],
+      "Preview": [
+        "预览"
+      ],
+      "Split": [
+        "分屏"
+      ]
+    },
+    "Plugins.MarkdownHybrid.Action": {
+      "Toggle Preview": [
+        "切换预览"
+      ],
+      "Toggle Side by Side": [
+        "切换并排显示"
+      ]
+    },
+    "Plugins.RichText.Info": {
+      "Embedding encrypted images directly inside the editor is not presently supported. You can attach files to be outside the editor instead. For embedding images directly inside this note, use the Image button in the toolbar and insert the URL of an image hosted externally (outside of Standard Notes). For more information, visit https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes.": [
+        "目前不支持直接在编辑器中嵌入加密图片。您可以改为将文件作为附件添加到编辑器之外。如需直接在此笔记中嵌入图片，请使用工具栏中的“图片”按钮，并插入外部托管（Standard Notes 之外）的图片网址。如需了解更多信息，请访问 https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes。"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Action": {
+      "Delete Completed": [
+        "删除已完成任务"
+      ],
+      "Reopen Completed": [
+        "重新打开已完成任务"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Confirmation": {
+      "Are you sure you want to delete completed tasks?": [
+        "确定要删除已完成任务吗？"
+      ],
+      "Are you sure you want to reopen completed tasks?": [
+        "确定要重新打开已完成任务吗？"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Info": {
+      "${ completedTasks.length }/${ totalLength } task completed": [
+        "已完成 ${ totalLength } 个任务中的 ${ completedTasks.length } 个"
+      ],
+      "${ completedTasks.length }/${ totalLength } task completed.": [
+        "已完成 ${ totalLength } 个任务中的 ${ completedTasks.length } 个。"
+      ],
+      "And ${ diff } other open task.": [
+        "以及其他 ${ diff } 个未完成任务。"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Label": {
+      "Completed Tasks": [
+        "已完成任务"
+      ],
+      "Open Tasks": [
+        "未完成任务"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Placeholder": {
+      "Type in your task, then press Enter.": [
+        "输入任务并按回车键。"
+      ]
+    },
+    "Plugins.Spreadsheets.Confirmation": {
+      "Importing will completely overwrite any existing data. Are you sure you want to continue?": [
+        "导入将完全覆盖所有现有数据。确定要继续吗？"
+      ]
+    },
+    "Plugins.Spreadsheets.Info": {
+      "Created with Secure Spreadsheets": [
+        "使用安全电子表格创建"
+      ],
+      "Note that importing from Excel may cause very large file sizes within Standard Notes, which may affect performance. You may continue with import, but if you notice performance issues, it is recommended you manually import data instead.": [
+        "请注意，从 Excel 导入可能会导致 Standard Notes 中的文件非常大，从而影响性能。您可以继续导入，但如果发现性能问题，建议改为手动导入数据。"
+      ]
+    }
+  }
+}

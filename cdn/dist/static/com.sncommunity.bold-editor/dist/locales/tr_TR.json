@@ -1,0 +1,382 @@
+{
+  "headers": {
+    "plural-forms": "nplurals=2; plural=(n > 1);",
+    "language": "tr_TR"
+  },
+  "contexts": {
+    "Plugins.AdvancedChecklist.Action": {
+      "Cancel": [
+        "İptal"
+      ],
+      "Close": [
+        "Kapat"
+      ],
+      "Confirm": [
+        "Onayla"
+      ],
+      "Delete": [
+        "Sil"
+      ],
+      "Delete Completed": [
+        "Silindi"
+      ],
+      "Delete group": [
+        "Grubu sil"
+      ],
+      "Merge groups": [
+        "Grupları birleştir"
+      ],
+      "Merge into another group": [
+        "Başka bir grup ile birleştir"
+      ],
+      "Migrate": [
+        "Birleştir"
+      ],
+      "Rename": [
+        "Yeniden adlandır"
+      ],
+      "Reopen Completed": [
+        "Yeniden açıldı"
+      ]
+    },
+    "Plugins.AdvancedChecklist.AriaLabel": {
+      "Options for '${ groupName }' group": [
+        "'${ groupName }' grubu için seçenekler"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Confirmation": {
+      "Are you sure you want to delete completed tasks in the '${ groupName }' group?": [
+        "'${ groupName } ' grubundaki tamamlanmış görevleri silmek istediğinize emin misiniz?"
+      ],
+      "Are you sure you want to delete the group '${ groupName }'?": [
+        "'${ groupName } ' grubunu silmek istediğinize emin misiniz?"
+      ],
+      "Are you sure you want to migrate legacy content to the new format?": [
+        "Eski içeriği yeni biçime aktarmak istediğinize emin misiniz?"
+      ],
+      "Are you sure you want to reopen completed tasks in the '${ groupName }' group?": [
+        "'${ groupName } ' grubundaki tamamlanmış görevleri yeniden açmak istediğinize emin misiniz?"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Error": {
+      "An error has occurred while parsing the note's content: ${ error }": [
+        "Notun içeriği işlenirken bir sorun çıktı: ${ error }"
+      ],
+      "The legacy content migration has been canceled by the user. Please reload this note to try again or switch to the Basic Checklist editor.": [
+        "Eski içerik aktarımı kullanıcı tarafından iptal edildi. Yeniden denemek veya Temel Kontrol Listesi düzenleyicisine geçmek için lütfen bu notu yeniden yükleyin."
+      ]
+    },
+    "Plugins.AdvancedChecklist.Info": {
+      "${ completedTasks.length }/${ allTasks.length } task completed": [
+        "${ completedTasks.length }/${ allTasks.length } görev tamamlandı",
+        "${ completedTasks.length }/${ allTasks.length } görev tamamlandı"
+      ],
+      "And ${ remainingGroups } other group": [
+        "Ve ${ remainingGroups } diğer grup",
+        "Ve ${ remainingGroups } diğer grup"
+      ],
+      "Get started by naming your first task group": [
+        "İlk görev grubunuzu adlandırarak başlayın"
+      ],
+      "Select which group you want to merge '${ groupName }' into:": [
+        "'${ groupName }' grubunu birleştirmek istediğiniz grubu seçin:"
+      ],
+      "There are no other groups to merge '${ groupName }' with.": [
+        "'${ groupName }' ile birleştirebileceğiniz başka bir grup yok."
+      ]
+    },
+    "Plugins.AdvancedChecklist.Label": {
+      "Completed": [
+        "Tamamlandı"
+      ],
+      "Open": [
+        "Aç"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Placeholder": {
+      "Enter new group name": [
+        "Yeni grup adını yazın"
+      ],
+      "Name your task group and press enter": [
+        "Görev grubunuza bir ad verin ve Enter tuşuna basın"
+      ],
+      "Type a task and press enter": [
+        "Bir görev yazın ve Enter tuşuna basın"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Title": {
+      "Delete group": [
+        "Grubu sil"
+      ],
+      "Merging task groups": [
+        "Görev grupları birleştiriliyor"
+      ],
+      "Renaming group '${ groupName }':": [
+        "'${ groupName } ' grubu yeniden adlandırılıyor:"
+      ]
+    },
+    "Plugins.Authenticator.Action": {
+      "Add new": [
+        "Yeni ekle"
+      ],
+      "Cancel": [
+        "İptal"
+      ],
+      "Clear color": [
+        "Rengi temizle"
+      ],
+      "Confirm": [
+        "Onayla"
+      ],
+      "Create": [
+        "Oluştur"
+      ],
+      "Edit": [
+        "Düzenle"
+      ],
+      "Export": [
+        "Dışa aktar"
+      ],
+      "OK": [
+        "Tamam"
+      ],
+      "Remove": [
+        "Kaldır"
+      ],
+      "Save": [
+        "Kaydet"
+      ],
+      "Upload QR Code": [
+        "Kare kod yükle"
+      ]
+    },
+    "Plugins.Authenticator.Confirmation": {
+      "Are you sure you want to auto-sort all entries alphabetically based on service name?": [
+        "Tüm kayıtları otomatik olarak hizmet adına göre alfabetik sıralamak istediğinize emin misiniz?"
+      ],
+      "Are you sure you want to remove this entry?": [
+        "Bu kaydı kaldırmak istediğinize emin misiniz?"
+      ]
+    },
+    "Plugins.Authenticator.Error": {
+      "Error reading QR code from image. Please try again.": [
+        "Görseldeki kare kod okunurken sorun çıktı. Lütfen yeniden deneyin."
+      ],
+      "The '${ otpData.type }' type is not supported.": [
+        "'${ otpData.type }' türü desteklenmiyor."
+      ],
+      "The note you selected already has existing data that is not valid with this editor. Please clear the note, or select a new one, and try again.": [
+        "Seçtiğiniz notta bu düzenleyici ile uyumlu olmayan veriler var. Lütfen notu silin veya yeni bir not seçip yeniden deneyin."
+      ]
+    },
+    "Plugins.Authenticator.Info": {
+      "${ entries.length } TokenVault Entries": [
+        "${ entries.length } TokenVault kaydı"
+      ],
+      "Copied value to clipboard.": [
+        "Değer panoya kopyalandı."
+      ],
+      "This color will change depending on your active theme.": [
+        "Bu renk etkin temanıza göre değişecek."
+      ],
+      "TokenVault Entries": [
+        "TokenVault kayıtları"
+      ]
+    },
+    "Plugins.Authenticator.Label": {
+      "Password only": [
+        "Yalnızca parola"
+      ]
+    },
+    "Plugins.Authenticator.Placeholder": {
+      "Account": [
+        "Hesap"
+      ],
+      "Notes": [
+        "Notlar"
+      ],
+      "Password": [
+        "Parola"
+      ],
+      "Password (optional)": [
+        "Parola (isteğe bağlı)"
+      ],
+      "Search entries...": [
+        "Kayıt ara..."
+      ],
+      "Secret": [
+        "Parola"
+      ],
+      "Service": [
+        "Hizmet"
+      ]
+    },
+    "Plugins.Authenticator.Title": {
+      "Add new entry": [
+        "Yeni kayıt ekle"
+      ],
+      "Auto-sort entries": [
+        "Kayıtlar otomatik olarak sıralansın"
+      ],
+      "Edit entry": [
+        "Kaydı düzenle"
+      ],
+      "Error": [
+        "Hata"
+      ],
+      "Invalid Note": [
+        "Not geçersiz"
+      ],
+      "Remove ${ editEntry.entry.service }": [
+        "${ editEntry.entry.service } kaldır"
+      ]
+    },
+    "Plugins.CodeEditor.Action": {
+      "Disable": [
+        "Kapat"
+      ],
+      "Enable": [
+        "Aç"
+      ],
+      "Set as Default": [
+        "Varsayılan olarak ayarla"
+      ]
+    },
+    "Plugins.CodeEditor.Info": {
+      "Success": [
+        "Başarılı"
+      ]
+    },
+    "Plugins.CodeEditor.Label": {
+      "Language:": [
+        "Dil:"
+      ],
+      "Vim mode": [
+        "Vim kipi"
+      ]
+    },
+    "Plugins.ComponentRelay.Error": {
+      "This editor is unable to communicate with Standard Notes. Your changes may not be saved. Please backup your changes, then restart the application and try again.": [
+        "Bu düzenleyici Standard Notes ile iletişim kuramıyor. Değişiklikleriniz kaydedilmeyebilir. Lütfen değişikliklerinizi yedekleyin ardından uygulamayı yeniden başlatıp yeniden deneyin."
+      ]
+    },
+    "Plugins.Editor.Action": {
+      "Cancel": [
+        "İptal"
+      ],
+      "Continue": [
+        "İlerle"
+      ]
+    },
+    "Plugins.Editor.Security": {
+      "We’ve detected that this note contains a script or code snippet which may be unsafe to execute. Scripts executed in the editor have the ability to impersonate as the editor to Standard Notes. Press Continue to mark this script as safe and proceed, or Cancel to avoid rendering this note.": [
+        "Bu notta yürütülmesi güvenli olmayacak bir betik veya kod parçası bulundu. Düzenleyicide yürütülen betikler Standard Notes üzerinde düzenleyici kimliğine bürünebilir. Bu betiği güvenli olarak işaretleyip ilerlemek için İlerle üzerine, bu notun görüntülenmesini engellemek için İptal üzerine basın."
+      ]
+    },
+    "Plugins.Excalidraw.Action": {
+      "Dark Mode": [
+        "Koyu tema"
+      ],
+      "Erase and Continue": [
+        "Sil ve ilerle"
+      ],
+      "Light Mode": [
+        "Açık tema"
+      ]
+    },
+    "Plugins.Excalidraw.Info": {
+      "1. Switch to a different editor. Your data will be maintained.": [
+        "1. Başka bir düzenleyiciye geçin. Verileriniz korunacak."
+      ],
+      "2. Click the \"Erase and Continue\" button below to erase your note data and start using this editor.": [
+        "2. Not verilerinizi silmek ve bu düzenleyiciyi kullanmaya başlamak için aşağıdaki \"Sil ve ilerle\" düğmesine tıklayın."
+      ],
+      "Loading...": [
+        "Yükleniyor..."
+      ],
+      "The existing note is not compatible with this editor. You have two options:": [
+        "Var olan not bu düzenleyici ile uyumlu değil. İki seçeneğiniz var:"
+      ]
+    },
+    "Plugins.MarkdownBasic.Action": {
+      "Edit": [
+        "Düzenle"
+      ],
+      "Preview": [
+        "Ön izleme"
+      ],
+      "Split": [
+        "Ayır"
+      ]
+    },
+    "Plugins.MarkdownHybrid.Action": {
+      "Toggle Preview": [
+        "Ön izlemeyi aç/kapat"
+      ],
+      "Toggle Side by Side": [
+        "Yan yana görüntülemeyi aç/kapat"
+      ]
+    },
+    "Plugins.RichText.Info": {
+      "Embedding encrypted images directly inside the editor is not presently supported. You can attach files to be outside the editor instead. For embedding images directly inside this note, use the Image button in the toolbar and insert the URL of an image hosted externally (outside of Standard Notes). For more information, visit https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes.": [
+        "Şifrelenmiş görsellerinden doğrudan düzenleyiciye eklenmesi şu anda desteklenmiyor. Bunun yerine dosyaları düzenleyicinin dışına ekleyebilirsiniz. Görselleri doğrudan bu nota eklemek için araç çubuğundaki Görsel düğmesini kullanın ve dışarıda barındırılan (Standard Notes dışında) bir görselin bağlantısını ekleyin. Ayrıntılı bilgi almak için https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes bölümüne bakabilirsiniz."
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Action": {
+      "Delete Completed": [
+        "Silindi"
+      ],
+      "Reopen Completed": [
+        "Yeniden açıldı"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Confirmation": {
+      "Are you sure you want to delete completed tasks?": [
+        "Tamamlanmış görevleri silmek istediğinize emin misiniz?"
+      ],
+      "Are you sure you want to reopen completed tasks?": [
+        "Tamamlanmış görevleri yeniden açmak istediğinize emin misiniz?"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Info": {
+      "${ completedTasks.length }/${ totalLength } task completed": [
+        "${ completedTasks.length }/${ totalLength } görev tamamlandı",
+        "${ completedTasks.length }/${ totalLength } görev tamamlandı"
+      ],
+      "${ completedTasks.length }/${ totalLength } task completed.": [
+        "${ completedTasks.length }/${ totalLength } görev tamamlandı.",
+        "${ completedTasks.length }/${ totalLength } görev tamamlandı."
+      ],
+      "And ${ diff } other open task.": [
+        "Ve ${ diff } diğer açık görev.",
+        "Ve ${ diff } diğer açık görev."
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Label": {
+      "Completed Tasks": [
+        "Tamamlanmış görevler"
+      ],
+      "Open Tasks": [
+        "Açık görevler"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Placeholder": {
+      "Type in your task, then press Enter.": [
+        "Görevinizi yazın ve Enter tuşuna basın."
+      ]
+    },
+    "Plugins.Spreadsheets.Confirmation": {
+      "Importing will completely overwrite any existing data. Are you sure you want to continue?": [
+        "İçe aktarma var olan tüm verilerin üzerine yazacak. İlerlemek istediğinize emin misiniz?"
+      ]
+    },
+    "Plugins.Spreadsheets.Info": {
+      "Created with Secure Spreadsheets": [
+        "Güvenli elektronik tablolar ile oluşturuldu"
+      ],
+      "Note that importing from Excel may cause very large file sizes within Standard Notes, which may affect performance. You may continue with import, but if you notice performance issues, it is recommended you manually import data instead.": [
+        "Excel üzerinden içe aktarma işleminin Standard Notes üzerinde dosya boyutlarının çok büyük olmasına neden olabileceğini ve bunun başarımı olumsuz etkileyebileceğini unutmayın. İçe aktarma işlemini sürdürebilirsiniz ancak başarım sorunları fark ederseniz verileri el ile içe aktarmanız önerilir."
+      ]
+    }
+  }
+}

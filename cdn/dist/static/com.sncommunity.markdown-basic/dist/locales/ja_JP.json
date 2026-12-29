@@ -1,0 +1,377 @@
+{
+  "headers": {
+    "plural-forms": "nplurals=1; plural=0;",
+    "language": "ja_JP"
+  },
+  "contexts": {
+    "Plugins.AdvancedChecklist.Action": {
+      "Cancel": [
+        "キャンセル"
+      ],
+      "Close": [
+        "閉じる"
+      ],
+      "Confirm": [
+        "確認"
+      ],
+      "Delete": [
+        "削除"
+      ],
+      "Delete Completed": [
+        "完了したタスクを削除"
+      ],
+      "Delete group": [
+        "グループを削除"
+      ],
+      "Merge groups": [
+        "グループを統合"
+      ],
+      "Merge into another group": [
+        "別のグループに統合"
+      ],
+      "Migrate": [
+        "移行"
+      ],
+      "Rename": [
+        "名前を変更"
+      ],
+      "Reopen Completed": [
+        "完了したタスクを再開"
+      ]
+    },
+    "Plugins.AdvancedChecklist.AriaLabel": {
+      "Options for '${ groupName }' group": [
+        "「${ groupName }」グループのオプション"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Confirmation": {
+      "Are you sure you want to delete completed tasks in the '${ groupName }' group?": [
+        "本当に「${ groupName }」グループの完了したタスクを削除しますか？"
+      ],
+      "Are you sure you want to delete the group '${ groupName }'?": [
+        "本当にグループ「${ groupName }」を削除しますか？"
+      ],
+      "Are you sure you want to migrate legacy content to the new format?": [
+        "本当に従来のコンテンツを新しい形式に移行しますか？"
+      ],
+      "Are you sure you want to reopen completed tasks in the '${ groupName }' group?": [
+        "本当に「${ groupName }」グループの完了したタスクを再開しますか？"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Error": {
+      "An error has occurred while parsing the note's content: ${ error }": [
+        "メモの内容の解析中にエラーが発生しました：${ error }"
+      ],
+      "The legacy content migration has been canceled by the user. Please reload this note to try again or switch to the Basic Checklist editor.": [
+        "従来のコンテンツの移行がキャンセルされました。もう一度試すにはこのメモを再読み込みするか、「Basic Checklist」エディターに切り替えてください。"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Info": {
+      "${ completedTasks.length }/${ allTasks.length } task completed": [
+        "${ allTasks.length }件中${ completedTasks.length }件のタスクが完了しました"
+      ],
+      "And ${ remainingGroups } other group": [
+        "ほかに${ remainingGroups }件のグループ"
+      ],
+      "Get started by naming your first task group": [
+        "最初のタスクグループに名前を付けて始めましょう。"
+      ],
+      "Select which group you want to merge '${ groupName }' into:": [
+        "「${ groupName }」の統合先のグループを選択してください："
+      ],
+      "There are no other groups to merge '${ groupName }' with.": [
+        "「${ groupName }」と統合できる他のグループはありません。"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Label": {
+      "Completed": [
+        "完了"
+      ],
+      "Open": [
+        "未完了"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Placeholder": {
+      "Enter new group name": [
+        "新しいグループ名を入力"
+      ],
+      "Name your task group and press enter": [
+        "タスクグループ名を入力してEnterキーを押してください。"
+      ],
+      "Type a task and press enter": [
+        "タスクを入力してEnterキーを押してください。"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Title": {
+      "Delete group": [
+        "グループを削除"
+      ],
+      "Merging task groups": [
+        "タスクグループの統合"
+      ],
+      "Renaming group '${ groupName }':": [
+        "グループ「${ groupName }」の名前を変更："
+      ]
+    },
+    "Plugins.Authenticator.Action": {
+      "Add new": [
+        "新しく追加"
+      ],
+      "Cancel": [
+        "キャンセル"
+      ],
+      "Clear color": [
+        "色の設定を解除"
+      ],
+      "Confirm": [
+        "確認"
+      ],
+      "Create": [
+        "作成"
+      ],
+      "Edit": [
+        "編集"
+      ],
+      "Export": [
+        "エクスポート"
+      ],
+      "OK": [
+        "OK"
+      ],
+      "Remove": [
+        "削除"
+      ],
+      "Save": [
+        "保存"
+      ],
+      "Upload QR Code": [
+        "QRコードをアップロード"
+      ]
+    },
+    "Plugins.Authenticator.Confirmation": {
+      "Are you sure you want to auto-sort all entries alphabetically based on service name?": [
+        "本当にすべてのエントリーをサービス名のアルファベット順に自動で並べ替えますか？"
+      ],
+      "Are you sure you want to remove this entry?": [
+        "本当にこのエントリーを削除しますか？"
+      ]
+    },
+    "Plugins.Authenticator.Error": {
+      "Error reading QR code from image. Please try again.": [
+        "画像からQRコードを読み取る際にエラーが発生しました。もう一度お試しください。"
+      ],
+      "The '${ otpData.type }' type is not supported.": [
+        "「${ otpData.type }」のタイプはサポートされていません。"
+      ],
+      "The note you selected already has existing data that is not valid with this editor. Please clear the note, or select a new one, and try again.": [
+        "選択したメモには、このエディターでは使用できない既存のデータが含まれています。メモの内容を消去するか、別のメモを選択して、もう一度お試しください。"
+      ]
+    },
+    "Plugins.Authenticator.Info": {
+      "${ entries.length } TokenVault Entries": [
+        "${ entries.length }件のTokenVaultエントリー"
+      ],
+      "Copied value to clipboard.": [
+        "値をクリップボードにコピーしました。"
+      ],
+      "This color will change depending on your active theme.": [
+        "この色は使用中のテーマによって変わります。"
+      ],
+      "TokenVault Entries": [
+        "件のTokenVaultエントリー"
+      ]
+    },
+    "Plugins.Authenticator.Label": {
+      "Password only": [
+        "パスワードのみ"
+      ]
+    },
+    "Plugins.Authenticator.Placeholder": {
+      "Account": [
+        "アカウント"
+      ],
+      "Notes": [
+        "メモ"
+      ],
+      "Password": [
+        "パスワード"
+      ],
+      "Password (optional)": [
+        "パスワード（任意）"
+      ],
+      "Search entries...": [
+        "エントリーを検索..."
+      ],
+      "Secret": [
+        "シークレット"
+      ],
+      "Service": [
+        "サービス"
+      ]
+    },
+    "Plugins.Authenticator.Title": {
+      "Add new entry": [
+        "新しいエントリーを追加"
+      ],
+      "Auto-sort entries": [
+        "エントリーを自動並べ替え"
+      ],
+      "Edit entry": [
+        "エントリーを編集"
+      ],
+      "Error": [
+        "エラー"
+      ],
+      "Invalid Note": [
+        "無効なメモ"
+      ],
+      "Remove ${ editEntry.entry.service }": [
+        "${ editEntry.entry.service }を削除"
+      ]
+    },
+    "Plugins.CodeEditor.Action": {
+      "Disable": [
+        "無効にする"
+      ],
+      "Enable": [
+        "有効にする"
+      ],
+      "Set as Default": [
+        "デフォルトとして設定"
+      ]
+    },
+    "Plugins.CodeEditor.Info": {
+      "Success": [
+        "成功"
+      ]
+    },
+    "Plugins.CodeEditor.Label": {
+      "Language:": [
+        "言語："
+      ],
+      "Vim mode": [
+        "Vimモード"
+      ]
+    },
+    "Plugins.ComponentRelay.Error": {
+      "This editor is unable to communicate with Standard Notes. Your changes may not be saved. Please backup your changes, then restart the application and try again.": [
+        "このエディターはStandard Notesと通信できません。変更が保存されない場合があります。変更内容をバックアップしてから、アプリケーションを再起動して、もう一度お試しください。"
+      ]
+    },
+    "Plugins.Editor.Action": {
+      "Cancel": [
+        "キャンセル"
+      ],
+      "Continue": [
+        "続行"
+      ]
+    },
+    "Plugins.Editor.Security": {
+      "We’ve detected that this note contains a script or code snippet which may be unsafe to execute. Scripts executed in the editor have the ability to impersonate as the editor to Standard Notes. Press Continue to mark this script as safe and proceed, or Cancel to avoid rendering this note.": [
+        "このメモに、実行すると危険な可能性のあるスクリプトまたはコードスニペットが含まれていることを検出しました。エディター内で実行されたスクリプトは、Standard Notesに対してエディターになりすますことができます。このスクリプトを安全とみなして続行するには「続行」を、このメモを表示しない場合は「キャンセル」を押してください。"
+      ]
+    },
+    "Plugins.Excalidraw.Action": {
+      "Dark Mode": [
+        "ダークモード"
+      ],
+      "Erase and Continue": [
+        "消去して続行"
+      ],
+      "Light Mode": [
+        "ライトモード"
+      ]
+    },
+    "Plugins.Excalidraw.Info": {
+      "1. Switch to a different editor. Your data will be maintained.": [
+        "1. 別のエディターに切り替えてください。データは保持されます。"
+      ],
+      "2. Click the \"Erase and Continue\" button below to erase your note data and start using this editor.": [
+        "2. 下の「消去して続行」ボタンをクリックしてメモのデータを消去し、このエディターの使用を開始します。"
+      ],
+      "Loading...": [
+        "読み込み中…"
+      ],
+      "The existing note is not compatible with this editor. You have two options:": [
+        "既存のメモはこのエディターに対応していません。次の2つの方法があります："
+      ]
+    },
+    "Plugins.MarkdownBasic.Action": {
+      "Edit": [
+        "編集"
+      ],
+      "Preview": [
+        "プレビュー"
+      ],
+      "Split": [
+        "分割"
+      ]
+    },
+    "Plugins.MarkdownHybrid.Action": {
+      "Toggle Preview": [
+        "プレビューの切り替え"
+      ],
+      "Toggle Side by Side": [
+        "横並び表示の切り替え"
+      ]
+    },
+    "Plugins.RichText.Info": {
+      "Embedding encrypted images directly inside the editor is not presently supported. You can attach files to be outside the editor instead. For embedding images directly inside this note, use the Image button in the toolbar and insert the URL of an image hosted externally (outside of Standard Notes). For more information, visit https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes.": [
+        "暗号化された画像をエディター内に直接埋め込むことは現在サポートされていません。代わりに、エディターの外部にファイルを添付できます。このメモに画像を直接埋め込むには、ツールバーの「画像」ボタンを使用して、Standard Notesの外部でホストされている画像のURLを挿入してください。詳しくは、https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes をご覧ください。"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Action": {
+      "Delete Completed": [
+        "完了したタスクを削除"
+      ],
+      "Reopen Completed": [
+        "完了したタスクを再開"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Confirmation": {
+      "Are you sure you want to delete completed tasks?": [
+        "本当に完了したタスクを削除しますか？"
+      ],
+      "Are you sure you want to reopen completed tasks?": [
+        "本当に完了したタスクを再開しますか？"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Info": {
+      "${ completedTasks.length }/${ totalLength } task completed": [
+        "${ totalLength }件中${ completedTasks.length }件のタスクが完了しました"
+      ],
+      "${ completedTasks.length }/${ totalLength } task completed.": [
+        "${ totalLength }件中${ completedTasks.length }件のタスクが完了しました。"
+      ],
+      "And ${ diff } other open task.": [
+        "ほかに${ diff }件の未完了のタスクがあります。"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Label": {
+      "Completed Tasks": [
+        "完了したタスク"
+      ],
+      "Open Tasks": [
+        "未完了のタスク"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Placeholder": {
+      "Type in your task, then press Enter.": [
+        "タスクを入力してEnterキーを押してください。"
+      ]
+    },
+    "Plugins.Spreadsheets.Confirmation": {
+      "Importing will completely overwrite any existing data. Are you sure you want to continue?": [
+        "インポートすると既存のデータはすべて上書きされます。本当に続行しますか？"
+      ]
+    },
+    "Plugins.Spreadsheets.Info": {
+      "Created with Secure Spreadsheets": [
+        "Secure Spreadsheetsで作成"
+      ],
+      "Note that importing from Excel may cause very large file sizes within Standard Notes, which may affect performance. You may continue with import, but if you notice performance issues, it is recommended you manually import data instead.": [
+        "Excelからのインポートでは、Standard Notes内でファイルサイズが非常に大きくなりパフォーマンスに影響する可能性があります。インポートを続行することはできますが、パフォーマンスの問題が発生した場合は手動でデータをインポートすることをおすすめします。"
+      ]
+    }
+  }
+}

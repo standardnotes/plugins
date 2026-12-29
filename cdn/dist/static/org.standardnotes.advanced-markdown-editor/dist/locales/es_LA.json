@@ -1,0 +1,382 @@
+{
+  "headers": {
+    "plural-forms": "nplurals=2; plural=(n != 1);",
+    "language": "es_LA"
+  },
+  "contexts": {
+    "Plugins.AdvancedChecklist.Action": {
+      "Cancel": [
+        "Cancelar"
+      ],
+      "Close": [
+        "Cerrar"
+      ],
+      "Confirm": [
+        "Confirmar"
+      ],
+      "Delete": [
+        "Borrar"
+      ],
+      "Delete Completed": [
+        "Eliminación completada"
+      ],
+      "Delete group": [
+        "Eliminar grupo"
+      ],
+      "Merge groups": [
+        "Fusionar grupos"
+      ],
+      "Merge into another group": [
+        "Fusionar con otro grupo"
+      ],
+      "Migrate": [
+        "Migrar"
+      ],
+      "Rename": [
+        "Renombrar"
+      ],
+      "Reopen Completed": [
+        "Reapertura completada"
+      ]
+    },
+    "Plugins.AdvancedChecklist.AriaLabel": {
+      "Options for '${ groupName }' group": [
+        "Opciones para el grupo «${ groupName }»"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Confirmation": {
+      "Are you sure you want to delete completed tasks in the '${ groupName }' group?": [
+        "¿En verdad desea eliminar las tareas completadas en el grupo «${ groupName }»?"
+      ],
+      "Are you sure you want to delete the group '${ groupName }'?": [
+        "¿En verdad desea eliminar «${ groupName }»?"
+      ],
+      "Are you sure you want to migrate legacy content to the new format?": [
+        "¿En verdad desea migrar el contenido heredado al formato nuevo?"
+      ],
+      "Are you sure you want to reopen completed tasks in the '${ groupName }' group?": [
+        "¿En verdad desea reabrir las tareas completadas en el grupo «${ groupName }»?"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Error": {
+      "An error has occurred while parsing the note's content: ${ error }": [
+        "Ocurió un error al analizar el contenido de la nota: ${ error }"
+      ],
+      "The legacy content migration has been canceled by the user. Please reload this note to try again or switch to the Basic Checklist editor.": [
+        "El usuario ha cancelado la migración del contenido heredado. Vuelva a cargar esta nota para volver a intentar o cambie al editor de la lista de comprobación básica."
+      ]
+    },
+    "Plugins.AdvancedChecklist.Info": {
+      "${ completedTasks.length }/${ allTasks.length } task completed": [
+        "${ completedTasks.length }/${ allTasks.length } tarea completada",
+        "${ completedTasks.length }/${ allTasks.length } tareas completadas"
+      ],
+      "And ${ remainingGroups } other group": [
+        "Y ${ remainingGroups } otro grupo",
+        "Y otros ${ remainingGroups } grupos"
+      ],
+      "Get started by naming your first task group": [
+        "Comience nombrando su primer grupo de tareas"
+      ],
+      "Select which group you want to merge '${ groupName }' into:": [
+        "Seleccione el grupo que quiere unir con '${ groupName }' :"
+      ],
+      "There are no other groups to merge '${ groupName }' with.": [
+        "No hay otros grupos con los que fusionar «${ groupName }»."
+      ]
+    },
+    "Plugins.AdvancedChecklist.Label": {
+      "Completed": [
+        "Completado"
+      ],
+      "Open": [
+        "Abrir"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Placeholder": {
+      "Enter new group name": [
+        "Ingrese el nombre del grupo"
+      ],
+      "Name your task group and press enter": [
+        "Nombre su grupo de tareas y presione ingresar"
+      ],
+      "Type a task and press enter": [
+        "Escriba una tarea y presione ingresar"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Title": {
+      "Delete group": [
+        "Eliminar grupo"
+      ],
+      "Merging task groups": [
+        "Fusionando grupos de tareas"
+      ],
+      "Renaming group '${ groupName }':": [
+        "Renombrando el grupo «${ groupName }»:"
+      ]
+    },
+    "Plugins.Authenticator.Action": {
+      "Add new": [
+        "Añadir nuevo"
+      ],
+      "Cancel": [
+        "Cancelar"
+      ],
+      "Clear color": [
+        "Borrar color"
+      ],
+      "Confirm": [
+        "Confirmar"
+      ],
+      "Create": [
+        "Crear"
+      ],
+      "Edit": [
+        "Editar"
+      ],
+      "Export": [
+        "Exportar"
+      ],
+      "OK": [
+        "Aceptar"
+      ],
+      "Remove": [
+        "Eliminar"
+      ],
+      "Save": [
+        "Guardar"
+      ],
+      "Upload QR Code": [
+        "Cargar código QR"
+      ]
+    },
+    "Plugins.Authenticator.Confirmation": {
+      "Are you sure you want to auto-sort all entries alphabetically based on service name?": [
+        "¿En verdad desea autoordenar las entradas alfabéticamente según nombre del servicio?"
+      ],
+      "Are you sure you want to remove this entry?": [
+        "¿En verdad desea eliminar esta entrada?"
+      ]
+    },
+    "Plugins.Authenticator.Error": {
+      "Error reading QR code from image. Please try again.": [
+        "Error al leer el código QR de la imagen. Intente de nuevo."
+      ],
+      "The '${ otpData.type }' type is not supported.": [
+        "El tipo «${ otpData.type }» no está soportado."
+      ],
+      "The note you selected already has existing data that is not valid with this editor. Please clear the note, or select a new one, and try again.": [
+        "La nota seleccionada ya contiene información que es inválida en este editor. Borre la nota o seleccione una nueva e intente de nuevo."
+      ]
+    },
+    "Plugins.Authenticator.Info": {
+      "${ entries.length } TokenVault Entries": [
+        "${ entries.length } entradas de TokenVault"
+      ],
+      "Copied value to clipboard.": [
+        "Valor copiado al portapapeles."
+      ],
+      "This color will change depending on your active theme.": [
+        "Este color cambiará dependiendo de su tema actual."
+      ],
+      "TokenVault Entries": [
+        "Entradas de TokenVault"
+      ]
+    },
+    "Plugins.Authenticator.Label": {
+      "Password only": [
+        "Solo contraseña"
+      ]
+    },
+    "Plugins.Authenticator.Placeholder": {
+      "Account": [
+        "Cuenta"
+      ],
+      "Notes": [
+        "Notas"
+      ],
+      "Password": [
+        "Contraseña"
+      ],
+      "Password (optional)": [
+        "Contraseña (opcional)"
+      ],
+      "Search entries...": [
+        "Buscar entradas..."
+      ],
+      "Secret": [
+        "Secreto"
+      ],
+      "Service": [
+        "Servicio"
+      ]
+    },
+    "Plugins.Authenticator.Title": {
+      "Add new entry": [
+        "Añadir una entrada nueva"
+      ],
+      "Auto-sort entries": [
+        "Auto ordenar entradas"
+      ],
+      "Edit entry": [
+        "Editar entrada"
+      ],
+      "Error": [
+        "Error"
+      ],
+      "Invalid Note": [
+        "Nota inválida"
+      ],
+      "Remove ${ editEntry.entry.service }": [
+        "Eliminar ${ editEntry.entry.service }"
+      ]
+    },
+    "Plugins.CodeEditor.Action": {
+      "Disable": [
+        "Desactivar"
+      ],
+      "Enable": [
+        "Activar"
+      ],
+      "Set as Default": [
+        "Establecer por defecto"
+      ]
+    },
+    "Plugins.CodeEditor.Info": {
+      "Success": [
+        "Operación exitosa"
+      ]
+    },
+    "Plugins.CodeEditor.Label": {
+      "Language:": [
+        "Idioma:"
+      ],
+      "Vim mode": [
+        "Modo Vim"
+      ]
+    },
+    "Plugins.ComponentRelay.Error": {
+      "This editor is unable to communicate with Standard Notes. Your changes may not be saved. Please backup your changes, then restart the application and try again.": [
+        "Este editor no puede comunicarse con Standard Notes. Puede que sus cambios no se guarden. Haga una copia de seguridad de sus cambios, luego reinicie la aplicación e intente de nuevo."
+      ]
+    },
+    "Plugins.Editor.Action": {
+      "Cancel": [
+        "Cancelar"
+      ],
+      "Continue": [
+        "Continuar"
+      ]
+    },
+    "Plugins.Editor.Security": {
+      "We’ve detected that this note contains a script or code snippet which may be unsafe to execute. Scripts executed in the editor have the ability to impersonate as the editor to Standard Notes. Press Continue to mark this script as safe and proceed, or Cancel to avoid rendering this note.": [
+        "Hemos detectado que esta nota contiene un script o fragmento de código que podría ser peligroso ejecutar. Los scripts ejecutados en el editor pueden suplantar la identidad del editor ante Standard Notes. Pulse Continuar para marcar este script como seguro y continuar, o Cancelar para evitar que se muestre esta nota."
+      ]
+    },
+    "Plugins.Excalidraw.Action": {
+      "Dark Mode": [
+        "Modo oscuro"
+      ],
+      "Erase and Continue": [
+        "Borrar y continuar"
+      ],
+      "Light Mode": [
+        "Modo claro"
+      ]
+    },
+    "Plugins.Excalidraw.Info": {
+      "1. Switch to a different editor. Your data will be maintained.": [
+        "1. Cambie a un editor diferente. Su información permanecerá guardada."
+      ],
+      "2. Click the \"Erase and Continue\" button below to erase your note data and start using this editor.": [
+        "2. Pulse el botón «Borrar y continuar» a continuación para borrar los datos de sus notas y comenzar a usar este editor."
+      ],
+      "Loading...": [
+        "Cargando..."
+      ],
+      "The existing note is not compatible with this editor. You have two options:": [
+        "La nota existente no es compatible con este editor. Tiene dos opciones:"
+      ]
+    },
+    "Plugins.MarkdownBasic.Action": {
+      "Edit": [
+        "Editar"
+      ],
+      "Preview": [
+        "Vista previa"
+      ],
+      "Split": [
+        "Dividir"
+      ]
+    },
+    "Plugins.MarkdownHybrid.Action": {
+      "Toggle Preview": [
+        "Alternar vista previa"
+      ],
+      "Toggle Side by Side": [
+        "Altenar lado a lado"
+      ]
+    },
+    "Plugins.RichText.Info": {
+      "Embedding encrypted images directly inside the editor is not presently supported. You can attach files to be outside the editor instead. For embedding images directly inside this note, use the Image button in the toolbar and insert the URL of an image hosted externally (outside of Standard Notes). For more information, visit https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes.": [
+        "Actualmente no se admite incrustar imágenes cifradas directamente en el editor. En su lugar, puede adjuntar archivos fuera del editor. Para incrustar imágenes directamente en esta nota, use el botón «Imagen» de la barra de herramientas e ingrese la URL de una imagen alojada externamente (fuera de Standard Notes). Para más información, visite https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes."
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Action": {
+      "Delete Completed": [
+        "Eliminación completada"
+      ],
+      "Reopen Completed": [
+        "Reapertura completada"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Confirmation": {
+      "Are you sure you want to delete completed tasks?": [
+        "¿En verdad desea eliminar las tareas completadas?"
+      ],
+      "Are you sure you want to reopen completed tasks?": [
+        "¿En verdad desea reabrir las tareas completadas?"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Info": {
+      "${ completedTasks.length }/${ totalLength } task completed": [
+        "${ completedTasks.length }/${ totalLength } tarea completada",
+        "${ completedTasks.length }/${ totalLength } tareas completadas"
+      ],
+      "${ completedTasks.length }/${ totalLength } task completed.": [
+        "${ completedTasks.length }/${ totalLength } tarea completada.",
+        "${ completedTasks.length }/${ totalLength } tareas completadas."
+      ],
+      "And ${ diff } other open task.": [
+        "Y ${ diff } tarea abierta.",
+        "Y otras ${ diff } tareas abiertas."
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Label": {
+      "Completed Tasks": [
+        "Tareas completadas"
+      ],
+      "Open Tasks": [
+        "Tareas abiertas"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Placeholder": {
+      "Type in your task, then press Enter.": [
+        "Escriba su tarea y luego presione Ingresar."
+      ]
+    },
+    "Plugins.Spreadsheets.Confirmation": {
+      "Importing will completely overwrite any existing data. Are you sure you want to continue?": [
+        "La importación sobreescribirá cualquier información existente. ¿En verdad desea continuar?"
+      ]
+    },
+    "Plugins.Spreadsheets.Info": {
+      "Created with Secure Spreadsheets": [
+        "Creado con hojas de cálculo seguras"
+      ],
+      "Note that importing from Excel may cause very large file sizes within Standard Notes, which may affect performance. You may continue with import, but if you notice performance issues, it is recommended you manually import data instead.": [
+        "Considere que importar desde Excel puede generar archivos muy grandes dentro de Standard Notes, lo que puede afectar el rendimiento. Puede continuar con la importación, pero si percibe problemas de rendimiento, se recomienda mejor importar la información de manera manual."
+      ]
+    }
+  }
+}
