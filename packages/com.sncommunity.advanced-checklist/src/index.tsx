@@ -1,11 +1,12 @@
 import './stylesheets/main.scss'
 
 import EditorKit, { EditorKitDelegate } from '@standardnotes/editor-kit'
-import React, { useCallback, useEffect, useLayoutEffect, useRef } from 'react'
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import ReactDOM from 'react-dom'
 import { renderToString } from 'react-dom/server'
 import { Provider } from 'react-redux'
 import styled from 'styled-components'
+import * as ttag from 'ttag'
 
 import { useAppDispatch, useAppSelector } from './app/hooks'
 import { store } from './app/store'
@@ -46,6 +47,7 @@ const CenteredContainer = styled.div`
 const TaskEditor: React.FC = () => {
   const note = useRef<any>()
   const editorKit = useRef<EditorKit>()
+  const [, setActiveLocale] = useState('en_US')
 
   const initialized = useAppSelector((state) => state.tasks.initialized)
   const groupedTasks = useAppSelector((state) => state.tasks.groups)
@@ -83,11 +85,18 @@ const TaskEditor: React.FC = () => {
 
     editorKit.current = new EditorKit(editorKitDelegate, {
       mode: 'json',
+      localization: {
+        ttag,
+        catalogsBaseUrl: 'locales',
+        onLocaleApplied: setActiveLocale,
+      },
     })
   }, [dispatch])
 
   useLayoutEffect(() => {
     configureEditorKit()
+    const kit = editorKit.current
+    return () => kit?.deinit()
   }, [configureEditorKit])
 
   const saveNote = useCallback(() => {

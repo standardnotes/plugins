@@ -1,6 +1,6 @@
 import React from 'react';
 import ComponentRelay from '@standardnotes/component-relay';
-import { c } from 'ttag';
+import { addLocale, c, setDefaultLang, useLocale } from 'ttag';
 const MarkdownIt = require('markdown-it');
 
 const EditMode = 0;
@@ -12,11 +12,7 @@ export default class Home extends React.Component {
   constructor(props) {
     super(props);
 
-    this.modes = [
-      { mode: EditMode, label: c('Plugins.MarkdownBasic.Action').t`Edit`, css: 'edit' },
-      { mode: SplitMode, label: c('Plugins.MarkdownBasic.Action').t`Split`, css: 'split' },
-      { mode: PreviewMode, label: c('Plugins.MarkdownBasic.Action').t`Preview`, css: 'preview' },
-    ];
+    this.modes = this.buildModes();
 
     this.state = { mode: this.modes[0] };
   }
@@ -128,9 +124,30 @@ export default class Home extends React.Component {
     });
   }
 
+  buildModes() {
+    return [
+      { mode: EditMode, label: c('Plugins.MarkdownBasic.Action').t`Edit`, css: 'edit' },
+      { mode: SplitMode, label: c('Plugins.MarkdownBasic.Action').t`Split`, css: 'split' },
+      { mode: PreviewMode, label: c('Plugins.MarkdownBasic.Action').t`Preview`, css: 'preview' },
+    ];
+  }
+
+  applyTranslations() {
+    const selectedMode = this.state.mode.mode;
+    this.modes = this.buildModes();
+    this.setState({
+      mode: this.modes.find((mode) => mode.mode === selectedMode) ?? this.modes[0],
+    });
+  }
+
   connectToBridge() {
     this.componentRelay = new ComponentRelay({
       targetWindow: window,
+      localization: {
+        ttag: { addLocale, setDefaultLang, useLocale },
+        catalogsBaseUrl: 'locales',
+        onLocaleApplied: () => this.applyTranslations(),
+      },
       onReady: () => {
         const { platform } = this.componentRelay;
         this.setState({ platform });

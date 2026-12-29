@@ -1,0 +1,382 @@
+{
+  "headers": {
+    "plural-forms": "nplurals=2; plural=(n != 1);",
+    "language": "de_DE"
+  },
+  "contexts": {
+    "Plugins.AdvancedChecklist.Action": {
+      "Cancel": [
+        "Abbrechen"
+      ],
+      "Close": [
+        "Schließen"
+      ],
+      "Confirm": [
+        "Bestätigen"
+      ],
+      "Delete": [
+        "Löschen"
+      ],
+      "Delete Completed": [
+        "Abgeschlossene löschen"
+      ],
+      "Delete group": [
+        "Gruppe löschen"
+      ],
+      "Merge groups": [
+        "Gruppen zusammenführen"
+      ],
+      "Merge into another group": [
+        "Mit anderer Gruppe zusammenführen"
+      ],
+      "Migrate": [
+        "Migrieren"
+      ],
+      "Rename": [
+        "Umbenennen"
+      ],
+      "Reopen Completed": [
+        "Abgeschlossene wieder öffnen"
+      ]
+    },
+    "Plugins.AdvancedChecklist.AriaLabel": {
+      "Options for '${ groupName }' group": [
+        "Optionen für die Gruppe „${ groupName }“"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Confirmation": {
+      "Are you sure you want to delete completed tasks in the '${ groupName }' group?": [
+        "Möchtest du die abgeschlossenen Aufgaben in der Gruppe „${ groupName }“ wirklich löschen?"
+      ],
+      "Are you sure you want to delete the group '${ groupName }'?": [
+        "Möchtest du die Gruppe „${ groupName }“ wirklich löschen?"
+      ],
+      "Are you sure you want to migrate legacy content to the new format?": [
+        "Möchtest du wirklich die alten Inhalte in das neue Format übertragen?"
+      ],
+      "Are you sure you want to reopen completed tasks in the '${ groupName }' group?": [
+        "Möchtest du abgeschlossene Aufgaben in der Gruppe „${ groupName }“ wirklich wieder öffnen?"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Error": {
+      "An error has occurred while parsing the note's content: ${ error }": [
+        "Fehler beim Analysieren des Inhalts der Notiz: ${ error }"
+      ],
+      "The legacy content migration has been canceled by the user. Please reload this note to try again or switch to the Basic Checklist editor.": [
+        "Die Migration der Altdaten wurde vom Benutzer abgebrochen. Bitte lade diese Notiz neu, um es noch einmal zu versuchen, oder wechsle zum einfachen Checklisten-Editor."
+      ]
+    },
+    "Plugins.AdvancedChecklist.Info": {
+      "${ completedTasks.length }/${ allTasks.length } task completed": [
+        "${ completedTasks.length }/${ allTasks.length } Aufgabe abgeschlossen",
+        "${ completedTasks.length }/${ allTasks.length } Aufgaben abgeschlossen"
+      ],
+      "And ${ remainingGroups } other group": [
+        "Und ${ remainingGroups } weitere Gruppe",
+        "Und ${ remainingGroups } weitere Gruppen"
+      ],
+      "Get started by naming your first task group": [
+        "Beginne, indem du einen Namen für deine erste Aufgabengruppe vergibst."
+      ],
+      "Select which group you want to merge '${ groupName }' into:": [
+        "Wähle, mit welcher Gruppe du „${ groupName }“ zusammenführen möchtest:"
+      ],
+      "There are no other groups to merge '${ groupName }' with.": [
+        "Es gibt keine weiteren Gruppen, mit denen „${ groupName }“ zusammengeführt werden kann."
+      ]
+    },
+    "Plugins.AdvancedChecklist.Label": {
+      "Completed": [
+        "Abgeschlossen"
+      ],
+      "Open": [
+        "Öffnen"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Placeholder": {
+      "Enter new group name": [
+        "Gib einen neuen Gruppennamen ein"
+      ],
+      "Name your task group and press enter": [
+        "Gib deiner Aufgabengruppe einen Namen und drücke die Eingabetaste."
+      ],
+      "Type a task and press enter": [
+        "Gib eine Aufgabe ein und drücke die Eingabetaste"
+      ]
+    },
+    "Plugins.AdvancedChecklist.Title": {
+      "Delete group": [
+        "Gruppe löschen"
+      ],
+      "Merging task groups": [
+        "Aufgabengruppen werden zusammengeführt ..."
+      ],
+      "Renaming group '${ groupName }':": [
+        "Gruppe „${ groupName }“ wird umbenannt:"
+      ]
+    },
+    "Plugins.Authenticator.Action": {
+      "Add new": [
+        "Hinzufügen"
+      ],
+      "Cancel": [
+        "Abbrechen"
+      ],
+      "Clear color": [
+        "Farbe entfernen"
+      ],
+      "Confirm": [
+        "Bestätigen"
+      ],
+      "Create": [
+        "Erstellen"
+      ],
+      "Edit": [
+        "Bearbeiten"
+      ],
+      "Export": [
+        "Exportieren"
+      ],
+      "OK": [
+        "OK"
+      ],
+      "Remove": [
+        "Entfernen"
+      ],
+      "Save": [
+        "Speichern"
+      ],
+      "Upload QR Code": [
+        "QR-Code hochladen"
+      ]
+    },
+    "Plugins.Authenticator.Confirmation": {
+      "Are you sure you want to auto-sort all entries alphabetically based on service name?": [
+        "Möchtest du wirklich alle Einträge automatisch alphabetisch nach Dienstnamen sortieren?"
+      ],
+      "Are you sure you want to remove this entry?": [
+        "Möchtest du diesen Eintrag wirklich entfernen?"
+      ]
+    },
+    "Plugins.Authenticator.Error": {
+      "Error reading QR code from image. Please try again.": [
+        "Fehler beim Lesen des QR-Codes aus dem Bild. Bitte versuche es noch einmal."
+      ],
+      "The '${ otpData.type }' type is not supported.": [
+        "Der Typ „${ otpData.type }“ wird nicht unterstützt."
+      ],
+      "The note you selected already has existing data that is not valid with this editor. Please clear the note, or select a new one, and try again.": [
+        "Die ausgewählte Notiz enthält bereits Daten, die mit diesem Editor nicht kompatibel sind. Bitte lösche den Inhalt der Notiz oder wähle eine neue. Versuche es anschließend noch einmal."
+      ]
+    },
+    "Plugins.Authenticator.Info": {
+      "${ entries.length } TokenVault Entries": [
+        "${ entries.length } Einträge im TokenSpeicher"
+      ],
+      "Copied value to clipboard.": [
+        "Der Wert wurde in die Zwischenablage kopiert."
+      ],
+      "This color will change depending on your active theme.": [
+        "Diese Farbe ändert sich abhängig von deinem aktiven Farbschema."
+      ],
+      "TokenVault Entries": [
+        "TokenVault-Einträge"
+      ]
+    },
+    "Plugins.Authenticator.Label": {
+      "Password only": [
+        "Nur Passwort"
+      ]
+    },
+    "Plugins.Authenticator.Placeholder": {
+      "Account": [
+        "Konto"
+      ],
+      "Notes": [
+        "Notizen"
+      ],
+      "Password": [
+        "Passwort"
+      ],
+      "Password (optional)": [
+        "Passwort (optional)"
+      ],
+      "Search entries...": [
+        "Einträge durchsuchen ..."
+      ],
+      "Secret": [
+        "Geheimnis"
+      ],
+      "Service": [
+        "Dienst"
+      ]
+    },
+    "Plugins.Authenticator.Title": {
+      "Add new entry": [
+        "Neuen Eintrag hinzufügen"
+      ],
+      "Auto-sort entries": [
+        "Einträge automatisch sortieren"
+      ],
+      "Edit entry": [
+        "Eintrag bearbeiten"
+      ],
+      "Error": [
+        "Fehler"
+      ],
+      "Invalid Note": [
+        "Ungültige Notiz"
+      ],
+      "Remove ${ editEntry.entry.service }": [
+        "${ editEntry.entry.service } entfernen"
+      ]
+    },
+    "Plugins.CodeEditor.Action": {
+      "Disable": [
+        "Deaktivieren"
+      ],
+      "Enable": [
+        "Aktivieren"
+      ],
+      "Set as Default": [
+        "Als Standard festlegen"
+      ]
+    },
+    "Plugins.CodeEditor.Info": {
+      "Success": [
+        "Erfolgreich"
+      ]
+    },
+    "Plugins.CodeEditor.Label": {
+      "Language:": [
+        "Sprache:"
+      ],
+      "Vim mode": [
+        "Vim-Modus"
+      ]
+    },
+    "Plugins.ComponentRelay.Error": {
+      "This editor is unable to communicate with Standard Notes. Your changes may not be saved. Please backup your changes, then restart the application and try again.": [
+        "Dieser Editor konnte keine Verbindung zu Standard Notes herstellen. Deine Änderungen werden möglicherweise nicht gespeichert. Bitte sichere deine Änderungen, starte die Anwendung anschließend neu und versuche es noch einmal."
+      ]
+    },
+    "Plugins.Editor.Action": {
+      "Cancel": [
+        "Abbrechen"
+      ],
+      "Continue": [
+        "Weiter"
+      ]
+    },
+    "Plugins.Editor.Security": {
+      "We’ve detected that this note contains a script or code snippet which may be unsafe to execute. Scripts executed in the editor have the ability to impersonate as the editor to Standard Notes. Press Continue to mark this script as safe and proceed, or Cancel to avoid rendering this note.": [
+        "Wir haben festgestellt, dass diese Notiz ein Skript oder einen Codeausschnitt enthält, dessen Ausführung möglicherweise ein Sicherheitsrisiko darstellt. Im Editor ausgeführte Skripte können sich gegenüber Standard Notes als Editor ausgeben. Klicke auf „Weiter“, um dieses Skript als sicher zu kennzeichnen und fortzufahren, oder auf „Abbrechen“, um das Öffnen dieser Notiz zu verhindern."
+      ]
+    },
+    "Plugins.Excalidraw.Action": {
+      "Dark Mode": [
+        "Dunkler Modus"
+      ],
+      "Erase and Continue": [
+        "Löschen und fortfahren"
+      ],
+      "Light Mode": [
+        "Heller Modus"
+      ]
+    },
+    "Plugins.Excalidraw.Info": {
+      "1. Switch to a different editor. Your data will be maintained.": [
+        "1. Wechsle in einen anderen Editor. Deine Daten bleiben dabei erhalten."
+      ],
+      "2. Click the \"Erase and Continue\" button below to erase your note data and start using this editor.": [
+        "2. Klicke unten auf den Button „Löschen und fortfahren“, um die Daten deiner Notiz zu löschen, und beginne mit der Nutzung dieses Editors."
+      ],
+      "Loading...": [
+        "Wird geladen ..."
+      ],
+      "The existing note is not compatible with this editor. You have two options:": [
+        "Die vorhandene Notiz ist mit diesem Editor nicht kompatibel. Du hast zwei Möglichkeiten:"
+      ]
+    },
+    "Plugins.MarkdownBasic.Action": {
+      "Edit": [
+        "Bearbeiten"
+      ],
+      "Preview": [
+        "Vorschau"
+      ],
+      "Split": [
+        "Aufteilen"
+      ]
+    },
+    "Plugins.MarkdownHybrid.Action": {
+      "Toggle Preview": [
+        "Vorschau Ein/Aus"
+      ],
+      "Toggle Side by Side": [
+        "Nebeneinanderansicht Ein/Aus"
+      ]
+    },
+    "Plugins.RichText.Info": {
+      "Embedding encrypted images directly inside the editor is not presently supported. You can attach files to be outside the editor instead. For embedding images directly inside this note, use the Image button in the toolbar and insert the URL of an image hosted externally (outside of Standard Notes). For more information, visit https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes.": [
+        "Das direkte Einbetten verschlüsselter Bilder in den Editor wird derzeit nicht unterstützt. Du kannst Dateien stattdessen außerhalb des Editors anhängen. Um Bilder direkt in diese Notiz einzubetten, klicke in der Symbolleiste auf den Button „Bild“ und füge die URL eines extern bereitgestellten Bildes (außerhalb von Standard Notes) ein. Weitere Informationen findest du unter https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes."
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Action": {
+      "Delete Completed": [
+        "Löschvorgang abgeschlossen"
+      ],
+      "Reopen Completed": [
+        "Abgeschlossene wieder öffnen"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Confirmation": {
+      "Are you sure you want to delete completed tasks?": [
+        "Möchtest du abgeschlossene Aufgaben wirklich löschen?"
+      ],
+      "Are you sure you want to reopen completed tasks?": [
+        "Möchtest du abgeschlossene Aufgaben wirklich wieder öffnen?"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Info": {
+      "${ completedTasks.length }/${ totalLength } task completed": [
+        "${ completedTasks.length }/${ totalLength } Aufgabe abgeschlossen",
+        "${ completedTasks.length }/${ totalLength } Aufgaben abgeschlossen"
+      ],
+      "${ completedTasks.length }/${ totalLength } task completed.": [
+        "${ completedTasks.length }/${ totalLength } Aufgabe abgeschlossen.",
+        "${ completedTasks.length }/${ totalLength } Aufgaben abgeschlossen."
+      ],
+      "And ${ diff } other open task.": [
+        "Und ${ diff } weitere offene Aufgabe.",
+        "Und ${ diff } weitere offene Aufgaben."
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Label": {
+      "Completed Tasks": [
+        "Abgeschlossene Aufgaben"
+      ],
+      "Open Tasks": [
+        "Ausstehende Aufgaben"
+      ]
+    },
+    "Plugins.SimpleTaskEditor.Placeholder": {
+      "Type in your task, then press Enter.": [
+        "Gib deine Aufgabe ein und drücke dann die Eingabetaste."
+      ]
+    },
+    "Plugins.Spreadsheets.Confirmation": {
+      "Importing will completely overwrite any existing data. Are you sure you want to continue?": [
+        "Durch den Import werden alle vorhandenen Daten vollständig überschrieben. Möchtest du wirklich fortfahren?"
+      ]
+    },
+    "Plugins.Spreadsheets.Info": {
+      "Created with Secure Spreadsheets": [
+        "Erstellt mit Secure Spreadsheets"
+      ],
+      "Note that importing from Excel may cause very large file sizes within Standard Notes, which may affect performance. You may continue with import, but if you notice performance issues, it is recommended you manually import data instead.": [
+        "Bitte beachte, dass der Import aus Excel zu sehr großen Dateien in Standard Notes führen kann, was eine Beeinträchtigung der Leistung verursachen kann. Du kannst mit dem Import fortfahren, doch wenn dir Leistungsprobleme auffallen, empfehlen wir, die Daten stattdessen manuell zu importieren."
+      ]
+    }
+  }
+}

@@ -1,5 +1,6 @@
 const path = require('path')
 const CopyPlugin = require('copy-webpack-plugin')
+const { localeCatalogCopyPattern } = require('../../scripts/localeCatalogs')
 const MiniCssExtractPlugin = require('mini-css-extract-plugin')
 const HtmlWebpackPlugin = require('html-webpack-plugin')
 
@@ -60,6 +61,7 @@ module.exports = {
           to: path.resolve(__dirname, 'dist/lib/component-relay.js'),
         },
         { from: require.resolve('sn-stylekit/dist/stylekit.css'), to: path.resolve(__dirname, 'dist/stylekit.css') },
+        localeCatalogCopyPattern(),
       ],
     }),
     new MiniCssExtractPlugin({

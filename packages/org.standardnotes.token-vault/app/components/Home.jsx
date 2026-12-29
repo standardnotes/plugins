@@ -7,6 +7,7 @@ import update from "immutability-helper"
 import React from "react"
 import ReorderIcon from "../assets/svg/reorder-icon.svg"
 import CopyNotification from "./CopyNotification"
+import * as ttag from "ttag"
 import { c } from "ttag"
 
 const initialState = {
@@ -86,6 +87,15 @@ export default class Home extends React.Component {
 
     this.editorKit = new EditorKit(delegate, {
       mode: "json",
+      localization: {
+        ttag,
+        catalogsBaseUrl: "locales",
+        onLocaleApplied: () => {
+          this.setState({
+            lastUpdated: Date.now(),
+          })
+        },
+      },
     })
   }
 

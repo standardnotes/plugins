@@ -1,5 +1,26 @@
 /* eslint-disable @typescript-eslint/no-var-requires */
-import { c } from 'ttag'
+import { addLocale, c, setDefaultLang, useLocale } from 'ttag'
+
+function applyMarkdownHybridToolbarTranslations() {
+  const toolbarElements = window.easymde?.toolbarElements
+  if (!toolbarElements) {
+    return
+  }
+
+  const titles = {
+    preview: c('Plugins.MarkdownHybrid.Action').t`Toggle Preview`,
+    'side-by-side': c('Plugins.MarkdownHybrid.Action').t`Toggle Side by Side`,
+  }
+
+  // EasyMDE replaces every "Alt" in tooltip text with ⌥ on macOS ("Alternar" → "⌥ernar").
+  // Set titles after init via toolbarElements, not through EasyMDE's title handling.
+  for (const [name, title] of Object.entries(titles)) {
+    const button = toolbarElements[name]
+    if (button) {
+      button.setAttribute('title', title)
+    }
+  }
+}
 
 document.addEventListener('DOMContentLoaded', function () {
   let workingNote
@@ -13,11 +34,17 @@ document.addEventListener('DOMContentLoaded', function () {
 
   const componentRelay = new ComponentRelay({
     targetWindow: window,
+    localization: {
+      ttag: { addLocale, setDefaultLang, useLocale },
+      catalogsBaseUrl: 'locales',
+      onLocaleApplied: applyMarkdownHybridToolbarTranslations,
+    },
     onReady: () => {
       document.body.classList.add(componentRelay.platform)
       document.body.classList.add(componentRelay.environment)
 
       initializeEditor()
+      applyMarkdownHybridToolbarTranslations()
     },
     handleRequestForContentHeight: () => {
       const baseHeight = 30
@@ -130,7 +157,8 @@ document.addEventListener('DOMContentLoaded', function () {
           default: true,
           name: 'preview',
           noDisable: true,
-          title: c('Plugins.MarkdownHybrid.Action').t`Toggle Preview`,
+          // English only — localized title applied in applyMarkdownHybridToolbarTranslations()
+          title: 'Toggle Preview',
           action: togglePreview,
         },
         {
@@ -139,7 +167,7 @@ document.addEventListener('DOMContentLoaded', function () {
           name: 'side-by-side',
           noDisable: true,
           noMobile: true,
-          title: c('Plugins.MarkdownHybrid.Action').t`Toggle Side by Side`,
+          title: 'Toggle Side by Side',
           action: toggleSideBySide,
         },
         '|',
@@ -162,6 +190,8 @@ document.addEventListener('DOMContentLoaded', function () {
         'table',
       ],
     })
+
+    applyMarkdownHybridToolbarTranslations()
 
     /**
      * Can be set to Infinity to make sure the whole document is always rendered,

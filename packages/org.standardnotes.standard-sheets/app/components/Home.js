@@ -1,6 +1,6 @@
 import React from 'react'
 import ComponentRelay from '@standardnotes/component-relay'
-import { c } from 'ttag'
+import { addLocale, c, setDefaultLang, useLocale } from 'ttag'
 
 export default class Home extends React.Component {
   constructor(props) {
@@ -136,6 +136,10 @@ export default class Home extends React.Component {
   connectToBridge() {
     this.componentRelay = new ComponentRelay({
       targetWindow: window,
+      localization: {
+        ttag: { addLocale, setDefaultLang, useLocale },
+        catalogsBaseUrl: 'locales',
+      },
       onReady: () => {
         const { platform } = this.componentRelay
         if (platform) {

@@ -570,7 +570,7 @@ it('should handle loading tasks into the tasks store, if an invalid payload is p
   expect(reducer(previousState, tasksLoaded('undefined'))).toMatchObject<TasksState>({
     ...previousState,
     initialized: false,
-    lastError: expect.stringContaining("An error has occurred while parsing the note's content"),
+    lastError: { type: 'parse-error', error: expect.stringContaining('SyntaxError:') },
   })
 })
 

@@ -3,6 +3,7 @@ const MiniCssExtractPlugin = require('mini-css-extract-plugin')
 const MergeIntoSingleFilePlugin = require('webpack-merge-and-include-globally')
 const HtmlWebpackPlugin = require('html-webpack-plugin')
 const CopyPlugin = require('copy-webpack-plugin')
+const { localeCatalogCopyPattern } = require('../../scripts/localeCatalogs')
 
 module.exports = {
   entry: [path.resolve(__dirname, 'src', 'main.js'), path.resolve(__dirname, 'src', 'main.scss')],
@@ -60,6 +61,7 @@ module.exports = {
           from: 'vendor',
           to: '.',
         },
+        localeCatalogCopyPattern(),
       ],
     }),
   ],

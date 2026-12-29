@@ -1,6 +1,8 @@
 const path = require('path')
 const MiniCssExtractPlugin = require('mini-css-extract-plugin')
 const HtmlWebpackPlugin = require('html-webpack-plugin')
+const CopyWebpackPlugin = require('copy-webpack-plugin')
+const { localeCatalogCopyPattern } = require('../../scripts/localeCatalogs')
 
 module.exports = {
   context: __dirname,
@@ -69,6 +71,9 @@ module.exports = {
       title: "TokenVault",
       template: 'editor.index.ejs',
       filename: 'index.html'
-    })
+    }),
+    new CopyWebpackPlugin({
+      patterns: [localeCatalogCopyPattern()],
+    }),
   ]
 }
