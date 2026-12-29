@@ -3,6 +3,7 @@ const CopyWebpackPlugin = require('copy-webpack-plugin');
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const MergeIntoSingleFilePlugin = require('webpack-merge-and-include-globally');
+const { localeCatalogCopyPattern } = require('../../scripts/localeCatalogs');
 
 module.exports = {
   context: __dirname,
@@ -72,5 +73,8 @@ module.exports = {
         ]
       }
   }),
+    new CopyWebpackPlugin({
+      patterns: [localeCatalogCopyPattern()],
+    }),
   ]
 };

@@ -1,4 +1,5 @@
 import styled from 'styled-components'
+import { c } from 'ttag'
 import { useAppSelector } from '../../app/hooks'
 
 const Container = styled.div`
@@ -17,7 +18,17 @@ const InvalidContentError: React.FC = () => {
     return <></>
   }
 
-  return <Container>{lastError}</Container>
+  if (lastError.type === 'migration-canceled') {
+    return (
+      <Container>
+        {c('Plugins.AdvancedChecklist.Error')
+          .t`The legacy content migration has been canceled by the user. Please reload this note to try again or switch to the Basic Checklist editor.`}
+      </Container>
+    )
+  }
+
+  const { error } = lastError
+  return <Container>{c('Plugins.AdvancedChecklist.Error').t`An error has occurred while parsing the note's content: ${error}`}</Container>
 }
 
 export default InvalidContentError

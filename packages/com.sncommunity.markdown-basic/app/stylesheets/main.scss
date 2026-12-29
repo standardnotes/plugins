@@ -28,9 +28,6 @@ body, html {
   background-color: var(--sn-stylekit-editor-background-color);
   color: var(--sn-stylekit-editor-foreground-color);
 
-  .sk-label {
-    width: 48px;
-  }
 }
 
 #editor-container {
@@ -233,6 +230,10 @@ body, html {
 
       &.selected {
         font-weight: bold;
+      }
+
+      .sk-label {
+        white-space: nowrap;
       }
     }
   }

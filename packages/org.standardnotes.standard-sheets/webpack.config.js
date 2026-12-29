@@ -1,5 +1,6 @@
 const path = require('path')
 const CopyWebpackPlugin = require('copy-webpack-plugin');
+const { localeCatalogCopyPattern } = require('../../scripts/localeCatalogs');
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 
 module.exports = {
@@ -49,6 +50,7 @@ module.exports = {
       patterns: [
         { from: './app/index.html', to: 'index.html' },
         { from: 'vendor', to: 'vendor' },
+        localeCatalogCopyPattern(),
       ]
     })
   ]

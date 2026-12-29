@@ -1,5 +1,4 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit'
-import { c } from 'ttag'
 import { arrayDefault, arrayMoveImmutable, isJsonString, parseMarkdownTasks, reorderTasksWithinSection } from '../../common/utils'
 
 export const LATEST_SCHEMA_VERSION = '1.0.0'
@@ -20,7 +19,7 @@ export type TasksState = {
   defaultSections: SectionModel[]
   initialized?: boolean
   legacyContent?: GroupModel
-  lastError?: string
+  lastError?: { type: 'migration-canceled' } | { type: 'parse-error'; error: string }
 }
 
 const initialState: TasksState = {
@@ -305,8 +304,7 @@ const tasksSlice = createSlice({
       } else {
         state.initialized = false
         state.groups = []
-        state.lastError = c('Plugins.AdvancedChecklist.Error')
-          .t`The legacy content migration has been canceled by the user. Please reload this note to try again or switch to the Basic Checklist editor.`
+        state.lastError = { type: 'migration-canceled' }
       }
 
       delete state.legacyContent
@@ -339,10 +337,9 @@ const tasksSlice = createSlice({
         state.defaultSections = newState.defaultSections
         state.initialized = true
         delete state.lastError
-      } catch (error: any) {
+      } catch (error: unknown) {
         state.initialized = false
-        state.lastError = c('Plugins.AdvancedChecklist.Error')
-          .t`An error has occurred while parsing the note's content: ${error}`
+        state.lastError = { type: 'parse-error', error: String(error) }
         return
       }
     },

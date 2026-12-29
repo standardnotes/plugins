@@ -2,7 +2,7 @@ import React from 'react';
 import EditorKit from '@standardnotes/editor-kit';
 import DOMPurify  from 'dompurify';
 import { SKAlert } from 'sn-stylekit';
-import { c } from 'ttag';
+import { addLocale, c, setDefaultLang, useLocale } from 'ttag';
 
 export default class Editor extends React.Component {
 
@@ -155,7 +155,12 @@ export default class Editor extends React.Component {
     this.editorKit = new EditorKit(delegate, {
       mode: 'html',
       // Redactor has its own debouncing, so we'll set ours to 0
-      coallesedSavingDelay: 0
+      coallesedSavingDelay: 0,
+      localization: {
+        ttag: { addLocale, setDefaultLang, useLocale },
+        catalogsBaseUrl: 'locales',
+        onLocaleApplied: () => this.setState({ localeRevision: Date.now() }),
+      },
     });
   }
 

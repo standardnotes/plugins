@@ -31,7 +31,7 @@
     ]
   },
   "dependencies": {
-    "@standardnotes/editor-kit": "standardnotes/editor-kit#fc7d1121f553cbb4cfb577d46c44cae07c87a511",
+    "@standardnotes/editor-kit": "standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95",
     "@standardnotes/styles": "1.6.1",
     "ttag": "^1.8.12"
   },

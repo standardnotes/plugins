@@ -1,4 +1,4 @@
-import { c } from 'ttag'
+import { addLocale, c, setDefaultLang, useLocale } from 'ttag'
 
 document.addEventListener('DOMContentLoaded', function () {
   let componentRelay
@@ -55,6 +55,10 @@ document.addEventListener('DOMContentLoaded', function () {
   function loadComponentRelay() {
     componentRelay = new ComponentRelay({
       targetWindow: window,
+      localization: {
+        ttag: { addLocale, setDefaultLang, useLocale },
+        catalogsBaseUrl: 'locales',
+      },
       onReady: () => {
         const platform = componentRelay.platform
         if (platform) {

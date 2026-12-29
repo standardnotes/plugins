@@ -26,6 +26,10 @@ export default class Tasks extends React.Component {
   }
 
   componentDidMount() {
+    TasksManager.get().setLocaleChangeHandler(() => {
+      this.updateTasks();
+      this.setState({});
+    });
     TasksManager.get().initiateBridge();
     this.updateTasks();
   }

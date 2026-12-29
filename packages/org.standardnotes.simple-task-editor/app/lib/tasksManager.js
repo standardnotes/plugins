@@ -1,6 +1,6 @@
 import Task from '@Models/Task'
 import ComponentRelay from '@standardnotes/component-relay'
-import { c, msgid } from 'ttag'
+import { addLocale, c, msgid, setDefaultLang, useLocale } from 'ttag'
 
 const TaskDelimitter = '\n'
 
@@ -15,6 +15,7 @@ function escapeHtml(text) {
 
 export default class TasksManager {
   spellcheckEnabled = true
+  localeChangeHandler = null
 
   /* Singleton */
   static instance = null
@@ -25,9 +26,20 @@ export default class TasksManager {
     return this.instance
   }
 
+  setLocaleChangeHandler(handler) {
+    this.localeChangeHandler = handler
+  }
+
   initiateBridge() {
     this.componentRelay = new ComponentRelay({
       targetWindow: window,
+      localization: {
+        ttag: { addLocale, setDefaultLang, useLocale },
+        catalogsBaseUrl: 'locales',
+        onLocaleApplied: () => {
+          this.localeChangeHandler && this.localeChangeHandler()
+        },
+      },
       onReady: () => {
         this.onReady && this.onReady()
       },

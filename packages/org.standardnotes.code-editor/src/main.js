@@ -1,19 +1,29 @@
-import { c } from 'ttag'
+import { addLocale, c, setDefaultLang, useLocale } from 'ttag'
 
 CodeMirror.modeURL = "dist/codemirror/mode/%N/%N.js";
 
 document.addEventListener('DOMContentLoaded', function () {
-  const defaultLanguageLabel = c('Plugins.CodeEditor.Action').t`Set as Default`
-  const successLabel = c('Plugins.CodeEditor.Info').t`Success`
-  const vimModeLabel = c('Plugins.CodeEditor.Label').t`Vim mode`
+  let defaultLanguageLabel
+  let successLabel
+  let vimModeLabel
 
-  const languageHeading = document.querySelector('#bar .left .sk-p')
-  if (languageHeading) {
-    languageHeading.textContent = c('Plugins.CodeEditor.Label').t`Language:`
-  }
-  const defaultLabelEl = document.getElementById('default-label')
-  if (defaultLabelEl) {
-    defaultLabelEl.textContent = defaultLanguageLabel
+  function applyTranslations() {
+    defaultLanguageLabel = c('Plugins.CodeEditor.Action').t`Set as Default`
+    successLabel = c('Plugins.CodeEditor.Info').t`Success`
+    vimModeLabel = c('Plugins.CodeEditor.Label').t`Vim mode`
+
+    const languageHeading = document.querySelector('#bar .left .sk-p')
+    if (languageHeading) {
+      languageHeading.textContent = c('Plugins.CodeEditor.Label').t`Language:`
+    }
+    const defaultLabelEl = document.getElementById('default-label')
+    if (defaultLabelEl) {
+      defaultLabelEl.textContent = defaultLabelEl.classList.contains('success') ? successLabel : defaultLanguageLabel
+    }
+
+    if (editor) {
+      updateVimStatus(editor.getOption('keyMap'))
+    }
   }
   const modeByModeMode = CodeMirror.modeInfo.reduce(function (acc, m) {
     if (acc[m.mode]) {
@@ -42,6 +52,10 @@ document.addEventListener('DOMContentLoaded', function () {
   function loadComponentRelay() {
     componentRelay = new ComponentRelay({
       targetWindow: window,
+      localization: {
+        ttag: { addLocale, setDefaultLang, useLocale },
+        onLocaleApplied: applyTranslations,
+      },
       onReady: () => {
         const platform = componentRelay.platform
         if (platform) {
@@ -207,13 +221,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // show a confirmation message
     const message = document.getElementById('default-label')
-    const original = defaultLanguageLabel
-    message.innerHTML = successLabel
+    message.textContent = successLabel
     message.classList.add('success')
 
     setTimeout(function () {
       message.classList.remove('success')
-      message.innerHTML = original
+      message.textContent = defaultLanguageLabel
     }, 750)
   }
 
@@ -289,7 +302,7 @@ document.addEventListener('DOMContentLoaded', function () {
         : c('Plugins.CodeEditor.Action').t`Enable`
     const buttonClass = keyMap === 'vim' ? 'danger' : 'success'
 
-    toggleButton.innerHTML = `${newAction} ${vimModeLabel}`
+    toggleButton.textContent = `${newAction} ${vimModeLabel}`
     toggleButton.classList.remove('danger')
     toggleButton.classList.remove('success')
     toggleButton.classList.add(buttonClass)
@@ -316,5 +329,6 @@ document.addEventListener('DOMContentLoaded', function () {
     return environment === 'mobile' ? 'textarea' : 'contenteditable'
   }
 
+  applyTranslations()
   loadComponentRelay()
 })
