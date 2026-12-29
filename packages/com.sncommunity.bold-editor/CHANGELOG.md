@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.9.0](https://github.com/standardnotes/plugins/compare/@standardnotes/bold-editor@1.8.0...@standardnotes/bold-editor@1.9.0) (2026-12-29)
+
+### Features
+
+* adds plugins localization ([#85](https://github.com/standardnotes/plugins/issues/85)) ([64a15f5](https://github.com/standardnotes/plugins/commit/64a15f520a02a00e2f25b7771840fec22b78ace6))
+
 # [1.8.0](https://github.com/standardnotes/plugins/compare/@standardnotes/bold-editor@1.7.15...@standardnotes/bold-editor@1.8.0) (2026-12-01)
 
 ### Features

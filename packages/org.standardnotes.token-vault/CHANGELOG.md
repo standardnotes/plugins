@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.6.0](https://github.com/standardnotes/plugins/compare/@standardnotes/authenticator@2.5.0...@standardnotes/authenticator@2.6.0) (2026-12-29)
+
+### Features
+
+* adds plugins localization ([#85](https://github.com/standardnotes/plugins/issues/85)) ([64a15f5](https://github.com/standardnotes/plugins/commit/64a15f520a02a00e2f25b7771840fec22b78ace6))
+
 # [2.5.0](https://github.com/standardnotes/plugins/compare/@standardnotes/authenticator@2.4.15...@standardnotes/authenticator@2.5.0) (2026-12-01)
 
 ### Features
