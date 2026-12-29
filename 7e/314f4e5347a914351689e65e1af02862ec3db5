@@ -1,0 +1,26 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7e314f4e5347a914351689e65e1af02862ec3db5",
+  "prompts": {},
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 451573,
+        "output_tokens": 4790,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2102144
+      },
+      "by_tool_model": {
+        "cursor::default": {
+          "input_tokens": 451573,
+          "output_tokens": 4790,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 2102144
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
