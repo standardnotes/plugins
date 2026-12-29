@@ -1,0 +1,112 @@
+packages/org.standardnotes.standard-sheets/package.json
+  h_ddce7f0538b395 26
+packages/org.standardnotes.token-vault/package.json
+  h_ddce7f0538b395 34
+yarn.lock
+  h_ddce7f0538b395 8397,8456,8496,8527,8582,8584,8592,8623,8625,8627,8630,8730,8766,8797,8826,8873,8918,8953,8996,9048
+  h_ddce7f0538b395 8594,8632
+package.json
+  h_ddce7f0538b395 33
+packages/org.standardnotes.plus-editor/package.json
+  h_ddce7f0538b395 33
+packages/org.standardnotes.advanced-markdown-editor/package.json
+  h_ddce7f0538b395 35
+scripts/localeCatalogs.js
+  h_ddce7f0538b395 1-11
+packages/org.standardnotes.code-editor/package.json
+  h_ddce7f0538b395 35
+packages/com.sncommunity.markdown-visual/package.json
+  h_ddce7f0538b395 42
+packages/org.standardnotes.simple-task-editor/package.json
+  h_ddce7f0538b395 33
+packages/com.sncommunity.bold-editor/package.json
+  h_ddce7f0538b395 40
+packages/com.sncommunity.markdown-basic/package.json
+  h_ddce7f0538b395 47
+packages/com.sncommunity.markdown-math/package.json
+  h_ddce7f0538b395 33
+packages/com.sncommunity.minimal-markdown/package.json
+  h_ddce7f0538b395 32
+packages/com.sncommunity.advanced-checklist/package.json
+  h_ddce7f0538b395 109
+README.md
+  h_ddce7f0538b395 19-28,31-51
+packages/com.sncommunity.advanced-checklist/cra-app.override.js
+  h_ddce7f0538b395 1-3,6
+packages/com.sncommunity.advanced-checklist/src/features/tasks/InvalidContentError.tsx
+  h_ddce7f0538b395 2,21-31
+packages/com.sncommunity.advanced-checklist/src/features/tasks/tasks-slice.test.ts
+  h_ddce7f0538b395 573
+packages/com.sncommunity.advanced-checklist/src/features/tasks/tasks-slice.ts
+  h_ddce7f0538b395 22,307,340,342
+packages/com.sncommunity.advanced-checklist/src/index.tsx
+  h_ddce7f0538b395 4,9,50,88-92,98-99
+packages/com.sncommunity.bold-editor/app/components/Editor.js
+  h_ddce7f0538b395 5,158-163
+packages/com.sncommunity.bold-editor/webpack.config.js
+  h_ddce7f0538b395 6,76-78
+packages/com.sncommunity.markdown-basic/app/components/Home.js
+  h_ddce7f0538b395 3,15,127-142,146-150
+packages/com.sncommunity.markdown-basic/app/stylesheets/main.scss
+  h_ddce7f0538b395 234-237
+packages/com.sncommunity.markdown-basic/webpack.config.js
+  h_ddce7f0538b395 3,66
+packages/org.standardnotes.advanced-markdown-editor/src/main.js
+  h_ddce7f0538b395 2-23,37-41,47,160-161,170,194-195
+packages/org.standardnotes.advanced-markdown-editor/webpack.config.js
+  h_ddce7f0538b395 3,64
+packages/org.standardnotes.code-editor/.eslintrc.js
+  h_ddce7f0538b395 9-10
+packages/org.standardnotes.code-editor/src/main.js
+  h_ddce7f0538b395 1,6-22,24-26,55-58,224,229,305,332
+packages/org.standardnotes.code-editor/webpack.config.js
+  h_ddce7f0538b395 4,54
+packages/org.standardnotes.plus-editor/src/main.js
+  h_ddce7f0538b395 1,58-61
+packages/org.standardnotes.plus-editor/webpack.config.js
+  h_ddce7f0538b395 6,64
+packages/org.standardnotes.simple-task-editor/app/components/Tasks.js
+  h_ddce7f0538b395 29-32
+packages/org.standardnotes.simple-task-editor/app/lib/tasksManager.js
+  h_ddce7f0538b395 3,18,29-32,36-42
+packages/org.standardnotes.simple-task-editor/webpack.config.js
+  h_ddce7f0538b395 4-5,58-61
+packages/org.standardnotes.standard-sheets/app/components/Home.js
+  h_ddce7f0538b395 3,139-142
+packages/org.standardnotes.standard-sheets/webpack.config.js
+  h_ddce7f0538b395 3,53
+packages/org.standardnotes.token-vault/app/components/Home.jsx
+  h_ddce7f0538b395 10,90-98
+packages/org.standardnotes.token-vault/webpack.config.js
+  h_ddce7f0538b395 4-5,74-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "848c3337a2d951cb9b03d527ab949d64c886391a",
+  "prompts": {},
+  "humans": {
+    "h_ddce7f0538b395": {
+      "author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 15622,
+        "output_tokens": 5935,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2329344
+      },
+      "by_tool_model": {
+        "cursor::default": {
+          "input_tokens": 15622,
+          "output_tokens": 5935,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 2329344
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
