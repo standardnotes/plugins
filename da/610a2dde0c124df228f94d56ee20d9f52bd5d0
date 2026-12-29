@@ -1,0 +1,53 @@
+yarn.lock
+  s_5045a8575a4582::t_9628a68bdf6861 8594,8632
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "da610a2dde0c124df228f94d56ee20d9f52bd5d0",
+  "prompts": {},
+  "sessions": {
+    "s_5045a8575a4582": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3330d0b4-baa6-462b-97d4-e9cc97b5f5b5",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 282283,
+        "output_tokens": 18390,
+        "cache_creation_input_tokens": 99394,
+        "cache_read_input_tokens": 4034715
+      },
+      "by_tool_model": {
+        "cursor::claude-opus-5-6": {
+          "input_tokens": 282283,
+          "output_tokens": 18390,
+          "cache_creation_input_tokens": 99394,
+          "cache_read_input_tokens": 4034715
+        }
+      },
+      "tool_uses": {
+        "delete": 2,
+        "grep": 374,
+        "read": 371,
+        "shell": 287,
+        "write": 149
+      }
+    },
+    "by_prompt": {
+      "s_5045a8575a4582": {
+        "input_tokens": 282283,
+        "output_tokens": 18390,
+        "cache_creation_input_tokens": 99394,
+        "cache_read_input_tokens": 4034715
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
