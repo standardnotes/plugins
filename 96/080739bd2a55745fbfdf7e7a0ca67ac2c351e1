@@ -1,0 +1,61 @@
+package.json
+  h_ddce7f0538b395 33
+packages/com.sncommunity.advanced-checklist/package.json
+  h_ddce7f0538b395 109
+packages/com.sncommunity.bold-editor/package.json
+  h_ddce7f0538b395 40
+packages/com.sncommunity.markdown-basic/package.json
+  h_ddce7f0538b395 47
+packages/com.sncommunity.markdown-math/package.json
+  h_ddce7f0538b395 33
+packages/com.sncommunity.markdown-visual/package.json
+  h_ddce7f0538b395 42
+packages/com.sncommunity.minimal-markdown/package.json
+  h_ddce7f0538b395 32
+packages/org.standardnotes.advanced-markdown-editor/package.json
+  h_ddce7f0538b395 35
+packages/org.standardnotes.code-editor/package.json
+  h_ddce7f0538b395 35
+packages/org.standardnotes.plus-editor/package.json
+  h_ddce7f0538b395 33
+packages/org.standardnotes.simple-task-editor/package.json
+  h_ddce7f0538b395 33
+packages/org.standardnotes.standard-sheets/package.json
+  h_ddce7f0538b395 26
+packages/org.standardnotes.token-vault/package.json
+  h_ddce7f0538b395 34
+scripts/localeCatalogs.js
+  h_ddce7f0538b395 1-11
+yarn.lock
+  h_ddce7f0538b395 8397,8456,8496,8527,8582,8584,8592,8623,8625,8627,8630,8730,8766,8797,8826,8873,8918,8953,8996,9048
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "96080739bd2a55745fbfdf7e7a0ca67ac2c351e1",
+  "prompts": {},
+  "humans": {
+    "h_ddce7f0538b395": {
+      "author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 1336982,
+        "output_tokens": 107095,
+        "cache_creation_input_tokens": 713486,
+        "cache_read_input_tokens": 40825967
+      },
+      "by_tool_model": {
+        "cursor::default": {
+          "input_tokens": 1336982,
+          "output_tokens": 107095,
+          "cache_creation_input_tokens": 713486,
+          "cache_read_input_tokens": 40825967
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
