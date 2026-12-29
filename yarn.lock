@@ -8591,7 +8591,7 @@ __metadata:
     ttag: ^1.8.12
   checksum: f01aea783dd664634a998d72ae3afcb0453727c29ee7922d21062c2e73c78f126a786bce7c2e693df2aa967f414da210fd44fd0405e7b03f72c1aa16b62a3871
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@standardnotes/dark-mint-theme@workspace:packages/com.sncommunity.dark-mint-theme":
   version: 0.0.0-use.local
@@ -8629,7 +8629,7 @@ __metadata:
     "@standardnotes/snjs": 2.147.2
   checksum: 42886e1895d84b49b7957875dfc0e4ad2a8f4afb230ceea31156443de826a03f7dd026076ebca3e054a31e1a4bf16a05b6198c5906cca730a7ccb479eb8de6fc
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@standardnotes/eslint-config-extensions@npm:1.0.1":
   version: 1.0.1

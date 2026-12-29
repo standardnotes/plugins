@@ -22,10 +22,6 @@ In Standard Notes desktop or web:
 - Use `localeCatalogCopyPattern()` from `scripts/localeCatalogs.js` in your build's `CopyWebpackPlugin` config. It puts the catalogs in `locales/` under the build output.
 - Pass the editor's `ttag` instance in the `localization` option of Component Relay or Editor Kit. Set `catalogsBaseUrl` relative to the editor HTML: Code uses `dist/locales` (the default), and Advanced Checklist uses `locales`. Use `onLocaleApplied` to refresh translated UI without remounting your editor.
 
-For release builds, update Component Relay first, then rebuild Editor Kit against that version, then update the plugins' dependency pins and remove the root `resolutions` block.
-
-For local testing, keep `resolutions` pointing `@standardnotes/component-relay` and `@standardnotes/editor-kit` at the sibling checkouts, build both libraries, then run `yarn install` here.
-
 ## Directory
 
 | Name               | Publisher                | Install Link                                                                                             |
