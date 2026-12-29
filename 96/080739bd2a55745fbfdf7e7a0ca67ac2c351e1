@@ -39,6 +39,15 @@ yarn.lock
       "author": "Antonella Sgarlatta <anto@standardnotes.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 24,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 13,
+    "git_diff_added_lines": 24,
+    "tool_model_breakdown": {}
+  },
   "token_usage": {
     "carried": {
       "total": {
