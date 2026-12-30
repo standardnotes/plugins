@@ -37,7 +37,7 @@
     "@babel/eslint-parser": "^7.13.14",
     "@babel/preset-env": "^7.13.12",
     "@babel/preset-react": "^7.13.13",
-    "@standardnotes/editor-kit": "standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95",
+    "@standardnotes/editor-kit": "standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7",
     "babel-loader": "^8.2.2",
     "copy-webpack-plugin": "*",
     "css-loader": "^5.2.0",

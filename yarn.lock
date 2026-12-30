@@ -8394,7 +8394,7 @@ __metadata:
     "@reach/visually-hidden": 0.16.0
     "@react-hook/resize-observer": ^1.2.5
     "@reduxjs/toolkit": 1.8.0
-    "@standardnotes/editor-kit": "standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95"
+    "@standardnotes/editor-kit": "standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7"
     "@standardnotes/stylekit": 5.23.0
     "@standardnotes/utils": 1.9.0
     "@testing-library/dom": 8.11.3
@@ -8453,7 +8453,7 @@ __metadata:
     "@babel/plugin-transform-runtime": ^7.18.5
     "@babel/preset-env": ^7.18.2
     "@babel/preset-react": ^7.17.12
-    "@standardnotes/editor-kit": "standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95"
+    "@standardnotes/editor-kit": "standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7"
     "@standardnotes/eslint-config-extensions": ^1.0.4
     "@standardnotes/styles": 1.6.1
     "@svgr/webpack": ^6.2.1
@@ -8493,7 +8493,7 @@ __metadata:
     "@babel/eslint-parser": ^7.13.14
     "@babel/preset-env": ^7.13.12
     "@babel/preset-react": ^7.13.13
-    "@standardnotes/editor-kit": "standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95"
+    "@standardnotes/editor-kit": "standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7"
     babel-loader: ^8.2.2
     copy-webpack-plugin: "*"
     css-loader: ^5.2.0
@@ -8524,7 +8524,7 @@ __metadata:
     "@babel/cli": ^7.12.10
     "@babel/core": ^7.12.10
     "@babel/preset-env": ^7.12.11
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     codemirror: 5.65.2
     copy-webpack-plugin: "*"
     css-loader: ^5.0.1
@@ -8579,9 +8579,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@standardnotes/component-relay@standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a":
+"@standardnotes/component-relay@standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9":
   version: 2.4.1
-  resolution: "@standardnotes/component-relay@https://github.com/standardnotes/component-relay.git#commit=3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+  resolution: "@standardnotes/component-relay@https://github.com/standardnotes/component-relay.git#commit=1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
   dependencies:
     "@standardnotes/common": ^1.43.0
     "@standardnotes/features": 1.54.0
@@ -8589,7 +8589,7 @@ __metadata:
     "@standardnotes/sncrypto-common": 1.13.0
     "@standardnotes/snjs": 2.147.2
     ttag: ^1.8.12
-  checksum: f01aea783dd664634a998d72ae3afcb0453727c29ee7922d21062c2e73c78f126a786bce7c2e693df2aa967f414da210fd44fd0405e7b03f72c1aa16b62a3871
+  checksum: 3a997457ec5c0961abee26fb7f4e26e2db71be931b443d8a486f5f8944d883b16444df25f38925fd046da569f983d6570ad7f6b5c41395f1dc75f7f5eaf3d0c4
   languageName: node
   linkType: hard
 
@@ -8620,14 +8620,14 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@standardnotes/editor-kit@standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95":
+"@standardnotes/editor-kit@standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7":
   version: 2.5.0
-  resolution: "@standardnotes/editor-kit@https://github.com/standardnotes/editor-kit.git#commit=48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95"
+  resolution: "@standardnotes/editor-kit@https://github.com/standardnotes/editor-kit.git#commit=7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7"
   dependencies:
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     "@standardnotes/models": 1.34.3
     "@standardnotes/snjs": 2.147.2
-  checksum: 42886e1895d84b49b7957875dfc0e4ad2a8f4afb230ceea31156443de826a03f7dd026076ebca3e054a31e1a4bf16a05b6198c5906cca730a7ccb479eb8de6fc
+  checksum: d211f3c2261f28fe9913aae907f65dd88e9c287eeb6afea1c7aaf189f481712e8b87aec5886ecd71ace438086a949cb30c554da76f85971815eb78359a9ff3a6
   languageName: node
   linkType: hard
 
@@ -8727,7 +8727,7 @@ __metadata:
     "@babel/preset-stage-0": ^7.8.3
     "@babel/register": ^7.10.5
     "@babel/runtime": ^7.11.2
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     "@standardnotes/eslint-config-extensions": ^1.0.0
     babel-loader: ^8.1.0
     copy-webpack-plugin: "*"
@@ -8763,7 +8763,7 @@ __metadata:
     "@babel/cli": ^7.13.10
     "@babel/core": ^7.13.13
     "@babel/preset-env": ^7.13.12
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     copy-webpack-plugin: "*"
     css-loader: ^5.2.0
     dompurify: ^2.2.9
@@ -8794,7 +8794,7 @@ __metadata:
     "@babel/cli": ^7.7.7
     "@babel/core": ^7.7.7
     "@babel/preset-env": ^7.7.7
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     draggabilly: ^2.2.0
     grunt: ^1.0.4
     grunt-babel: ^8.0.0
@@ -8823,7 +8823,7 @@ __metadata:
   dependencies:
     "@babel/core": ^7.11.1
     "@babel/preset-env": ^7.11.0
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     babel-cli: ^6.26.0
     codemirror: ^5.56.0
     grunt: ^1.2.1
@@ -8870,7 +8870,7 @@ __metadata:
     "@milkdown/prose": 5.5.0
     "@milkdown/react": 5.5.0
     "@milkdown/theme-nord": 5.5.0
-    "@standardnotes/editor-kit": "standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95"
+    "@standardnotes/editor-kit": "standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7"
     "@standardnotes/styles": 1.6.1
     "@testing-library/dom": ^8.11.3
     "@testing-library/jest-dom": ^5.16.2
@@ -8915,7 +8915,7 @@ __metadata:
     "@lerna-lite/publish": ^4.10.5
     "@lerna-lite/run": ^4.10.5
     "@lerna-lite/version": ^4.10.5
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     "@typescript-eslint/eslint-plugin": ^5.20.0
     "@typescript-eslint/parser": ^5.20.0
     changelog-parser: ^2.8.1
@@ -8950,7 +8950,7 @@ __metadata:
     "@babel/core": ^7.13.8
     "@babel/eslint-parser": ^7.13.8
     "@babel/preset-env": ^7.13.8
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     "@standardnotes/eslint-config-extensions": 1.0.1
     bootstrap: 3.4.1
     css-loader: ^5.1.0
@@ -8993,7 +8993,7 @@ __metadata:
     "@babel/plugin-transform-runtime": ^7.13.0
     "@babel/preset-env": ^7.13.10
     "@babel/preset-react": ^7.12.13
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     "@standardnotes/eslint-config-extensions": ^1.0.2
     babel-loader: ^8.2.2
     css-loader: ^5.1.3
@@ -9045,7 +9045,7 @@ __metadata:
     "@babel/plugin-transform-runtime": ^7.10.1
     "@babel/preset-env": ^7.14.7
     "@babel/preset-react": ^7.10.1
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     "@standardnotes/eslint-config-extensions": ^1.0.4
     babel-loader: ^8.2.2
     copy-webpack-plugin: "*"

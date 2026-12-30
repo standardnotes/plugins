@@ -44,7 +44,7 @@
     "@babel/preset-stage-0": "^7.8.3",
     "@babel/register": "^7.10.5",
     "@babel/runtime": "^7.11.2",
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a",
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9",
     "@standardnotes/eslint-config-extensions": "^1.0.0",
     "babel-loader": "^8.1.0",
     "copy-webpack-plugin": "*",

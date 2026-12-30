@@ -30,7 +30,7 @@
     "@babel/cli": "^7.7.7",
     "@babel/core": "^7.7.7",
     "@babel/preset-env": "^7.7.7",
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a",
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9",
     "draggabilly": "^2.2.0",
     "grunt": "^1.0.4",
     "grunt-babel": "^8.0.0",

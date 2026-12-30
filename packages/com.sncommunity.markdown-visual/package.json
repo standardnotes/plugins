@@ -39,7 +39,7 @@
     "test": "echo \"Error: no test specified\" && exit 0"
   },
   "dependencies": {
-    "@standardnotes/editor-kit": "standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95",
+    "@standardnotes/editor-kit": "standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7",
     "@standardnotes/styles": "1.6.1"
   },
   "devDependencies": {
