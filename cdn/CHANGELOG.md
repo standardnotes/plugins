@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.15.46](https://github.com/standardnotes/plugins/compare/@standardnotes/community-cdn@0.15.45...@standardnotes/community-cdn@0.15.46) (2026-12-30)
+
+**Note:** Version bump only for package @standardnotes/community-cdn
+
 ## [0.15.45](https://github.com/standardnotes/plugins/compare/@standardnotes/community-cdn@0.15.44...@standardnotes/community-cdn@0.15.45) (2026-12-29)
 
 **Note:** Version bump only for package @standardnotes/community-cdn

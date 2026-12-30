@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.8.1](https://github.com/standardnotes/plugins/compare/@standardnotes/simple-task-editor@1.8.0...@standardnotes/simple-task-editor@1.8.1) (2026-12-30)
+
+**Note:** Version bump only for package @standardnotes/simple-task-editor
+
 # [1.8.0](https://github.com/standardnotes/plugins/compare/@standardnotes/simple-task-editor@1.7.0...@standardnotes/simple-task-editor@1.8.0) (2026-12-29)
 
 ### Features

@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.11.1](https://github.com/standardnotes/plugins/compare/@standardnotes/rich-text@1.11.0...@standardnotes/rich-text@1.11.1) (2026-12-30)
+
+**Note:** Version bump only for package @standardnotes/rich-text
+
 # [1.11.0](https://github.com/standardnotes/plugins/compare/@standardnotes/rich-text@1.10.0...@standardnotes/rich-text@1.11.0) (2026-12-29)
 
 ### Features
