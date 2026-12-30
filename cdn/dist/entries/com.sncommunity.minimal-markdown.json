@@ -8,12 +8,12 @@
   "file_type": "md",
   "showInGallery": true,
   "identifier": "com.sncommunity.minimal-markdown",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.minimal-markdown/index.html",
   "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.minimal-markdown.zip",
   "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.minimal-markdown.json",
   "publisher": "Standard Notes Community",
   "description": "A minimal Markdown editor with live rendering and in-text search via Ctrl/Cmd + F",
-  "base64Hash": "dd4fea83e335be21abbfe31d928dd9349dcf056bdc8c67dd5e247a0a30088fb8",
-  "binaryHash": "147de5fae54e7faf704481c59ebb3f6d86a7ca6cbf5919e27240166c389ec14b"
+  "base64Hash": "2c1a4fa74d7ef849db2785979ee8eaa1adff9a18dd45e34d9408cfff730629d4",
+  "binaryHash": "28c466445d8d5913b46e15bd334e19bee68dc918cb7a1cd6a222866fb4e2d5f9"
 }

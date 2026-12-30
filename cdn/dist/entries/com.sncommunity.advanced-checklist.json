@@ -8,12 +8,12 @@
   "file_type": "json",
   "showInGallery": true,
   "identifier": "com.sncommunity.advanced-checklist",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "url": "https://standardnotes.github.io/plugins/cdn/dist/static/com.sncommunity.advanced-checklist/build/index.html",
   "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/com.sncommunity.advanced-checklist.zip",
   "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/com.sncommunity.advanced-checklist.json",
   "publisher": "Standard Notes Community",
   "description": "A task editor with grouping functionality.",
-  "base64Hash": "5bc9c014eea24949e209ae0de839e742bbeeef9926628e1fd1d30b0497809c2e",
-  "binaryHash": "86f6e25f64aa1c9bfb7c04827f9564449265467983c1e078c5a587cfd59ea7bd"
+  "base64Hash": "31ab577eab839b52c0228eadd2fa23628e648de76b892b3e4447e7dac679d166",
+  "binaryHash": "8ddf4baf70aaecee3404bad6edd8325ccda38f22229144190f3d0cf8c5bd1760"
 }

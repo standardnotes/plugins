@@ -8,12 +8,12 @@
   "file_type": "html",
   "showInGallery": true,
   "identifier": "org.standardnotes.plus-editor",
-  "version": "1.11.0",
+  "version": "1.11.1",
   "url": "https://standardnotes.github.io/plugins/cdn/dist/static/org.standardnotes.plus-editor/dist/index.html",
   "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/org.standardnotes.plus-editor.zip",
   "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/org.standardnotes.plus-editor.json",
   "publisher": "Standard Notes Community",
   "description": "From highlighting to custom font sizes and colors, to tables and lists, this editor is perfect for crafting any document.",
-  "base64Hash": "572c041cadc011241608fc378125eaedde5be679f1b75b98fd17731102f4c2cd",
-  "binaryHash": "0a6c4eed9ee7a2a5e57c2e8782f5321abac1b33db5641699c2c44267a1c18436"
+  "base64Hash": "da04c142b6f5e620cc30ef440da6d65c1f745af8caf385af7921961579a4fbdb",
+  "binaryHash": "ce8eae6058873bc51c7c802cd72e5636b567fa87bb5b77c7fa0988fa379a6662"
 }

@@ -8,12 +8,12 @@
   "file_type": "md",
   "showInGallery": true,
   "identifier": "org.standardnotes.simple-task-editor",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "url": "https://standardnotes.github.io/plugins/cdn/dist/static/org.standardnotes.simple-task-editor/dist/index.html",
   "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/org.standardnotes.simple-task-editor.zip",
   "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/org.standardnotes.simple-task-editor.json",
   "publisher": "Standard Notes Community",
   "description": "A great way to manage short-term and long-term to-do's. You can mark tasks as completed, change their order, and edit the text naturally in place.",
-  "base64Hash": "e431bb6af13e92de7f6ad6f4392dd90e1d4472b571f0e05fd911d1253ce917cd",
-  "binaryHash": "e61d584baf95b439df56fd143193c8e9a51ec1558c65d4c185d82672e4fc5209"
+  "base64Hash": "5f67c431ece8615508fd1b9ab0fb1b1bf7fe766b743ce0e4f73a49aabf850633",
+  "binaryHash": "57a796bfa6c4a054b64cf0f4bf2e2253e492f3c284b709f6cae7e67ceb3ca057"
 }
